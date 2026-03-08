@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Shot Caller">
+<meta name="theme-color" content="#0f0e0c">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIj4KPHJlY3Qgd2lkdGg9IjE5MiIgaGVpZ2h0PSIxOTIiIHJ4PSIzNSIgZmlsbD0iIzBmMGUwYyIvPgo8Y2lyY2xlIGN4PSI5Ni4wIiBjeT0iOTYuMCIgcj0iODguMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzg3MTZjIiBzdHJva2Utd2lkdGg9IjQuOCIgb3BhY2l0eT0iMC41Ii8+CjxjaXJjbGUgY3g9Ijk2LjAiIGN5PSI5Ni4wIiByPSI2MS40IiBmaWxsPSJub25lIiBzdHJva2U9IiM3ODcxNmMiIHN0cm9rZS13aWR0aD0iMy44IiBvcGFjaXR5PSIwLjQiLz4KPGNpcmNsZSBjeD0iOTYuMCIgY3k9Ijk2LjAiIHI9IjMwLjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5NzcwNiIgc3Ryb2tlLXdpZHRoPSI0LjgiIG9wYWNpdHk9IjAuNyIvPgo8bGluZSB4MT0iOTYiIHkxPSItMTEuOCIgeDI9Ijk2IiB5Mj0iMjcuMSIgc3Ryb2tlPSIjNzg3MTZjIiBzdHJva2Utd2lkdGg9IjIuMyIgb3BhY2l0eT0iMC41Ii8+CjxsaW5lIHgxPSI5NiIgeTE9IjE2NC45IiB4Mj0iOTYiIHkyPSIyMDMuOCIgc3Ryb2tlPSIjNzg3MTZjIiBzdHJva2Utd2lkdGg9IjIuMyIgb3BhY2l0eT0iMC41Ii8+CjxsaW5lIHgxPSItMTEuOCIgeTE9Ijk2IiB4Mj0iMjcuMSIgeTI9Ijk2IiBzdHJva2U9IiM3ODcxNmMiIHN0cm9rZS13aWR0aD0iMi4zIiBvcGFjaXR5PSIwLjUiLz4KPGxpbmUgeDE9IjE2NC45IiB5MT0iOTYiIHgyPSIyMDMuOCIgeTI9Ijk2IiBzdHJva2U9IiM3ODcxNmMiIHN0cm9rZS13aWR0aD0iMi4zIiBvcGFjaXR5PSIwLjUiLz4KPGNpcmNsZSBjeD0iMTAzLjMiIGN5PSI5Ni4wIiByPSI4LjYiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iMTAzLjkiIGN5PSIxMDMuOSIgcj0iNy43IiBmaWxsPSIjZjU5ZTBiIi8+CjxjaXJjbGUgY3g9IjkwLjEiIGN5PSIxMDMuMSIgcj0iOC4xIiBmaWxsPSIjZjU5ZTBiIi8+CjxjaXJjbGUgY3g9Ijg2LjEiIGN5PSI4Ny43IiByPSI3LjMiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iMTAwLjciIGN5PSI5MC40IiByPSI4LjYiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iMTIwLjQiIGN5PSIxMDQuOSIgcj0iNy4zIiBmaWxsPSIjZjU5ZTBiIi8+CjxjaXJjbGUgY3g9IjEwOS4yIiBjeT0iMTI0LjQiIHI9IjcuNyIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSI5MS44IiBjeT0iMTE5LjYiIHI9IjYuOSIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSI3MS44IiBjeT0iMTEzLjAiIHI9IjguMSIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSI2OC44IiBjeT0iOTEuMiIgcj0iNy4zIiBmaWxsPSIjZjU5ZTBiIi8+CjxjaXJjbGUgY3g9Ijc4LjAiIGN5PSI3MC40IiByPSI3LjciIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iOTguMyIgY3k9IjcwLjIiIHI9IjYuOSIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSIxMTguNyIgY3k9Ijc3LjAiIHI9IjcuMyIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSIxMTkuOSIgY3k9IjkzLjkiIHI9IjcuNyIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSIxNDEuNCIgY3k9IjEwNC4wIiByPSI2LjUiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iMTM0LjEiIGN5PSIxMjguMCIgcj0iNi45IiBmaWxsPSIjZjU5ZTBiIi8+CjxjaXJjbGUgY3g9IjEwNy40IiBjeT0iMTM4LjciIHI9IjYuMSIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSI3OS42IiBjeT0iMTQxLjEiIHI9IjYuNSIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSI1Ni4xIiBjeT0iMTE5LjAiIHI9IjYuOSIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSI0Ni41IiBjeT0iMTAwLjMiIHI9IjYuMSIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSI1Ny44IiBjeT0iNzMuOSIgcj0iNi41IiBmaWxsPSIjZjU5ZTBiIi8+CjxjaXJjbGUgY3g9Ijc1LjciIGN5PSI1Mi41IiByPSI2LjkiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iMTA3LjkiIGN5PSI1MS41IiByPSI2LjEiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iMTMxLjIiIGN5PSI2MC44IiByPSI2LjUiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iMTM3LjUiIGN5PSI4MC45IiByPSI2LjkiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iMTYyLjAiIGN5PSIxMTMuNyIgcj0iNS44IiBmaWxsPSIjZjU5ZTBiIi8+CjxjaXJjbGUgY3g9IjEzNy4yIiBjeT0iMTU0LjgiIHI9IjUuNCIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSI5Ni4wIiBjeT0iMTYyLjQiIHI9IjUuOCIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSI1NS44IiBjeT0iMTUzLjQiIHI9IjUuNCIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSIzMS44IiBjeT0iMTE5LjQiIHI9IjUuOCIgZmlsbD0iI2Y1OWUwYiIvPgo8Y2lyY2xlIGN4PSIyOC41IiBjeT0iNzEuNCIgcj0iNS40IiBmaWxsPSIjZjU5ZTBiIi8+CjxjaXJjbGUgY3g9IjYyLjgiIGN5PSIzOC41IiByPSI1LjgiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iMTA4LjIiIGN5PSIyNy4wIiByPSI1LjQiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iMTUyLjAiIGN5PSI1Ni44IiByPSI1LjgiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iMTc1LjgiIGN5PSIxNDIuMSIgcj0iNC42IiBmaWxsPSIjZjU5ZTBiIi8+CjxjaXJjbGUgY3g9IjYuMCIgY3k9IjEyOC44IiByPSI0LjIiIGZpbGw9IiNmNTllMGIiLz4KPGNpcmNsZSBjeD0iODAuMyIgY3k9IjcuMSIgcj0iNC42IiBmaWxsPSIjZjU5ZTBiIi8+Cgo8Y2lyY2xlIGN4PSI5Ni4wIiBjeT0iOTYuMCIgcj0iNC4yIiBmaWxsPSIjZmJiZjI0Ii8+Cjwvc3ZnPg==">
+<title>Shot Caller</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0f0e0c; --surface: #1a1916; --surface2: #222018; --border: #2e2c28;
+  --accent: #c8a84b; --accent2: #8b6914; --danger: #c84b4b; --good: #4bc87a;
+  --factory: #5b9bd4; --factory2: #3a6a96; --warn: #d4843a;
+  --text: #e8e4d8; --muted: #7a7568; --faint: #3a3830;
+  --cull: #8b2020; --pass: #1a4a2a; --marginal: #4a3a10;
+  --tab-h: 58px; --header-h: 52px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; overflow: hidden; background: var(--bg); color: var(--text); font-family: 'IBM Plex Sans', sans-serif; font-size: 15px; }
+
+/* ── APP SHELL ── */
+.app { display: flex; flex-direction: column; height: 100%; height: 100dvh; }
+
+/* ── PAGE HEADER ── */
+.page-header {
+height: var(–header-h); background: var(–surface); border-bottom: 1px solid var(–border);
+display: flex; align-items: center; padding: 0 16px; flex-shrink: 0; gap: 10px;
+}
+.page-header-title { font-family: ‘Bebas Neue’, sans-serif; font-size: 20px; letter-spacing: 3px; color: var(–accent); flex: 1; }
+.page-header-title.f { color: var(–factory); }
+.page-header-title.g { color: var(–good); }
+.page-header-title.w { color: var(–warn); }
+.header-badge { font-family: ‘IBM Plex Mono’, monospace; font-size: 10px; color: var(–muted); background: var(–surface2); border: 1px solid var(–border); padding: 3px 8px; border-radius: 20px; }
+.header-stat { display: flex; flex-direction: column; align-items: flex-end; }
+.header-stat-val { font-family: ‘Bebas Neue’, sans-serif; font-size: 20px; color: var(–accent); line-height: 1; }
+.header-stat-val.f { color: var(–factory); }
+.header-stat-label { font-family: ‘IBM Plex Mono’, monospace; font-size: 8px; color: var(–muted); text-transform: uppercase; letter-spacing: 0.5px; }
+
+/* ── PAGES ── */
+.page { display: none; flex: 1; flex-direction: column; overflow: hidden; min-height: 0; }
+.page.active { display: flex; }
+
+/* ── SUB TABS (inside page) ── */
+.subtab-bar { display: flex; background: var(–surface); border-bottom: 1px solid var(–border); flex-shrink: 0; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.subtab-bar::-webkit-scrollbar { display: none; }
+.stab { flex: 1; min-width: 80px; padding: 11px 8px; background: none; border: none; border-bottom: 2px solid transparent; color: var(–muted); font-family: ‘IBM Plex Mono’, monospace; font-size: 10px; letter-spacing: 0.8px; text-transform: uppercase; cursor: pointer; white-space: nowrap; }
+.stab.act { color: var(–accent); border-bottom-color: var(–accent); }
+.stab.act-f { color: var(–factory); border-bottom-color: var(–factory); }
+
+/* ── PANEL SYSTEM ── */
+.panel { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 14px 14px 24px; min-height: 0; }
+.panel.hidden { display: none; }
+.panel::-webkit-scrollbar { width: 3px; }
+.panel::-webkit-scrollbar-thumb { background: var(–border); }
+
+/* ── SECTION CARDS ── */
+.scard { background: var(–surface); border: 1px solid var(–border); border-radius: 8px; overflow: hidden; margin-bottom: 12px; }
+.scard-hd { padding: 11px 14px; border-bottom: 1px solid var(–border); font-family: ‘Bebas Neue’, sans-serif; font-size: 13px; letter-spacing: 2px; color: var(–accent); display: flex; justify-content: space-between; align-items: center; }
+.scard-hd.f { color: var(–factory); }
+.scard-body { padding: 14px; }
+
+/* ── SESSION LIST CARDS ── */
+.sc { background: var(–surface); border: 1px solid var(–border); border-radius: 8px; padding: 14px; margin-bottom: 10px; cursor: pointer; position: relative; }
+.sc.sel { border-color: var(–accent); }
+.sc.sel-f { border-color: var(–factory); }
+.sc-row1 { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 4px; }
+.sc-name { font-family: ‘IBM Plex Mono’, monospace; font-size: 13px; color: var(–accent); font-weight: 500; flex: 1; padding-right: 8px; }
+.sc-name.f { color: var(–factory); }
+.sc-hits { font-family: ‘Bebas Neue’, sans-serif; font-size: 22px; color: var(–accent); line-height: 1; }
+.sc-hits.f { color: var(–factory); }
+.sc-row2 { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; }
+.sc-meta { font-size: 12px; color: var(–muted); line-height: 1.5; }
+.sc-badges { display: flex; gap: 5px; align-items: center; }
+.del-btn { background: none; border: 1px solid var(–border); color: var(–muted); cursor: pointer; font-size: 12px; padding: 4px 8px; border-radius: 4px; }
+
+/* ── VERDICT BADGES ── */
+.vbadge { font-family: ‘IBM Plex Mono’, monospace; font-size: 9px; letter-spacing: 1px; padding: 3px 7px; border-radius: 3px; text-transform: uppercase; font-weight: 500; }
+.v-cull { background: var(–cull); color: #ff9999; }
+.v-pass { background: var(–pass); color: #7fdfaa; }
+.v-marginal { background: var(–marginal); color: #e0c060; }
+.v-pending { background: var(–faint); color: var(–muted); }
+
+/* ── FORMS ── */
+.fs { margin-bottom: 20px; }
+.fs-title { font-family: ‘Bebas Neue’, sans-serif; font-size: 13px; letter-spacing: 2px; color: var(–accent); margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px solid var(–border); }
+.fs-title.f { color: var(–factory); }
+.fld { margin-bottom: 12px; }
+label { display: block; font-size: 10px; color: var(–muted); text-transform: uppercase; letter-spacing: 1px; font-family: ‘IBM Plex Mono’, monospace; margin-bottom: 5px; }
+input, select, textarea {
+width: 100%; background: var(–bg); border: 1px solid var(–border); color: var(–text);
+padding: 10px 12px; font-family: ‘IBM Plex Mono’, monospace; font-size: 14px;
+border-radius: 6px; outline: none; transition: border-color 0.15s;
+-webkit-appearance: none; appearance: none;
+}
+select { background-image: url(“data:image/svg+xml,%3Csvg xmlns=‘http://www.w3.org/2000/svg’ width=‘12’ height=‘8’ viewBox=‘0 0 12 8’%3E%3Cpath d=‘M1 1l5 5 5-5’ stroke=’%237a7568’ stroke-width=‘1.5’ fill=‘none’/%3E%3C/svg%3E”); background-repeat: no-repeat; background-position: right 12px center; padding-right: 36px; }
+input:focus, select:focus, textarea:focus { border-color: var(–accent); }
+.ff input:focus, .ff select:focus, .ff textarea:focus { border-color: var(–factory); }
+select option { background: var(–surface); }
+textarea { resize: none; min-height: 70px; font-family: ‘IBM Plex Sans’, sans-serif; font-size: 13px; line-height: 1.5; }
+.fr2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.btn {
+width: 100%; padding: 14px; background: var(–accent); color: var(–bg);
+border: none; font-family: ‘Bebas Neue’, sans-serif; font-size: 17px; letter-spacing: 2px;
+cursor: pointer; border-radius: 8px; margin-top: 6px;
+}
+.btn-f { background: var(–factory); }
+.btn-sm { font-size: 13px; padding: 11px; }
+.btn-outline { background: transparent; border: 1px solid var(–accent); color: var(–accent); }
+.btn-outline.f { border-color: var(–factory); color: var(–factory); }
+
+/* ── RANGE SLIDERS ── */
+.rg { display: flex; align-items: center; gap: 10px; }
+input[type=“range”] { flex: 1; padding: 0; height: 4px; accent-color: var(–accent); }
+input[type=“range”].fr { accent-color: var(–factory); }
+.rv { font-family: ‘Bebas Neue’, sans-serif; font-size: 18px; color: var(–accent); width: 30px; text-align: right; }
+.rv.f { color: var(–factory); }
+
+/* ── UPLOAD ZONE ── */
+.upz { border: 2px dashed var(–border); border-radius: 8px; padding: 20px 14px; text-align: center; cursor: pointer; background: var(–surface2); margin-top: 6px; }
+.upz.over { border-color: var(–accent); background: rgba(200,168,75,0.05); }
+.upz.fupz.over { border-color: var(–factory); }
+.upz-icon { font-size: 28px; margin-bottom: 6px; }
+.upz-txt { font-size: 12px; color: var(–muted); font-family: ‘IBM Plex Mono’, monospace; line-height: 1.7; }
+input[type=“file”] { display: none; }
+
+/* ── PAPER THUMBNAILS ── */
+.paper-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+.paper-thumb { position: relative; border: 1px solid var(–border); border-radius: 5px; overflow: hidden; background: var(–surface2); }
+.paper-thumb img { width: 100%; display: block; aspect-ratio: 1; object-fit: cover; }
+.paper-thumb-label { position: absolute; bottom: 0; left: 0; right: 0; background: rgba(0,0,0,0.75); font-family: ‘IBM Plex Mono’, monospace; font-size: 9px; color: var(–accent); padding: 3px 5px; text-align: center; }
+.paper-remove { position: absolute; top: 4px; right: 4px; background: rgba(200,75,75,0.9); border: none; color: white; cursor: pointer; font-size: 12px; width: 20px; height: 20px; border-radius: 3px; display: flex; align-items: center; justify-content: center; }
+.paper-count { font-family: ‘IBM Plex Mono’, monospace; font-size: 11px; color: var(–accent); margin-top: 8px; text-align: center; }
+.paper-count.full { color: var(–warn); }
+
+/* ── AI PANEL ── */
+.aip { background: var(–surface2); border: 1px solid var(–border); border-radius: 6px; padding: 14px; margin-top: 10px; }
+.aip-title { font-family: ‘IBM Plex Mono’, monospace; font-size: 9px; color: var(–accent); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+.analyzing { display: flex; align-items: center; gap: 10px; color: var(–muted); font-family: ‘IBM Plex Mono’, monospace; font-size: 11px; }
+.dp { display: flex; gap: 4px; }
+.dp span { width: 6px; height: 6px; background: var(–accent); border-radius: 50%; animation: pulse 1.2s infinite; }
+.dp span:nth-child(2) { animation-delay: 0.2s; }
+.dp span:nth-child(3) { animation-delay: 0.4s; }
+@keyframes pulse { 0%,80%,100%{opacity:.2;transform:scale(.8)} 40%{opacity:1;transform:scale(1)} }
+
+/* ── VERDICT BOX ── */
+.verdict-box { border-radius: 6px; padding: 14px 16px; margin-bottom: 12px; border: 1px solid; }
+.verdict-cull { background: rgba(139,32,32,0.2); border-color: var(–danger); }
+.verdict-pass { background: rgba(26,74,42,0.3); border-color: var(–good); }
+.verdict-marginal { background: rgba(74,58,16,0.3); border-color: var(–warn); }
+.verdict-label { font-family: ‘Bebas Neue’, sans-serif; font-size: 22px; letter-spacing: 2px; margin-bottom: 4px; }
+.verdict-cull .verdict-label { color: var(–danger); }
+.verdict-pass .verdict-label { color: var(–good); }
+.verdict-marginal .verdict-label { color: var(–warn); }
+.verdict-sub { font-size: 11px; line-height: 1.7; color: var(–text); font-family: ‘IBM Plex Mono’, monospace; }
+
+/* ── DATA DISPLAY ── */
+.stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(–border); border: 1px solid var(–border); border-radius: 6px; overflow: hidden; margin-bottom: 12px; }
+.stat-cell { background: var(–surface2); padding: 12px 14px; }
+.stat-label { font-size: 9px; color: var(–muted); font-family: ‘IBM Plex Mono’, monospace; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 3px; }
+.stat-val { font-family: ‘Bebas Neue’, sans-serif; font-size: 22px; color: var(–accent); line-height: 1; }
+.stat-val.f { color: var(–factory); }
+.stat-val.good { color: var(–good); }
+.stat-val.bad { color: var(–danger); }
+.stat-val.warn { color: var(–warn); }
+
+.dr { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(–faint); align-items: flex-start; gap: 10px; }
+.dr:last-child { border-bottom: none; }
+.dl { font-size: 10px; color: var(–muted); font-family: ‘IBM Plex Mono’, monospace; text-transform: uppercase; letter-spacing: 0.5px; flex-shrink: 0; }
+.dv { font-size: 12px; font-family: ‘IBM Plex Mono’, monospace; color: var(–text); text-align: right; }
+
+/* ── CHART BARS ── */
+.bc { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
+.br { display: flex; align-items: center; gap: 9px; }
+.bl { font-family: ‘IBM Plex Mono’, monospace; font-size: 11px; color: var(–muted); width: 90px; flex-shrink: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bt { flex: 1; height: 22px; background: var(–surface2); border-radius: 3px; overflow: hidden; }
+.bf { height: 100%; background: linear-gradient(90deg, var(–accent2), var(–accent)); border-radius: 3px; transition: width 0.5s ease; display: flex; align-items: center; justify-content: flex-end; padding-right: 7px; min-width: 3px; }
+.bf.fbf { background: linear-gradient(90deg, var(–factory2), var(–factory)); }
+.bv { font-family: ‘Bebas Neue’, sans-serif; font-size: 12px; color: var(–bg); }
+
+/* ── TABLES ── */
+.tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { width: 100%; border-collapse: collapse; min-width: 400px; }
+th { padding: 8px 12px; text-align: left; font-family: ‘IBM Plex Mono’, monospace; font-size: 9px; color: var(–muted); text-transform: uppercase; letter-spacing: 0.8px; background: var(–surface2); border-bottom: 1px solid var(–border); white-space: nowrap; }
+td { padding: 10px 12px; border-bottom: 1px solid var(–faint); font-family: ‘IBM Plex Mono’, monospace; font-size: 11px; color: var(–text); }
+tr:last-child td { border-bottom: none; }
+
+/* ── DUPLEX SECTION ── */
+.dup-divider { border-top: 1px dashed var(–border); margin: 10px 0; }
+
+/* ── THRESHOLD INDICATORS ── */
+.ti { display: flex; align-items: flex-start; gap: 8px; padding: 10px 12px; border-radius: 6px; margin-bottom: 10px; font-family: ‘IBM Plex Mono’, monospace; font-size: 11px; line-height: 1.5; border: 1px solid; }
+.ti-cull { background: rgba(139,32,32,0.15); border-color: var(–danger); color: #ff9999; }
+.ti-pass { background: rgba(26,74,42,0.2); border-color: var(–good); color: #7fdfaa; }
+.ti-marginal { background: rgba(74,58,16,0.2); border-color: var(–warn); color: #e0c060; }
+.ti-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; margin-top: 3px; }
+.ti-cull .ti-dot { background: var(–danger); }
+.ti-pass .ti-dot { background: var(–good); }
+.ti-marginal .ti-dot { background: var(–warn); }
+
+/* ── TAG ── */
+.tag { display: inline-block; padding: 2px 6px; background: var(–faint); border-radius: 3px; font-size: 9px; font-family: ‘IBM Plex Mono’, monospace; color: var(–muted); margin-right: 3px; }
+.tag-f { color: var(–factory); background: rgba(91,155,212,0.12); }
+.tag-h { color: var(–accent); background: rgba(200,168,75,0.12); }
+
+/* ── EMPTY STATE ── */
+.es { text-align: center; padding: 48px 20px; color: var(–muted); }
+.es-icon { font-size: 40px; margin-bottom: 12px; opacity: 0.4; }
+.es-title { font-family: ‘Bebas Neue’, sans-serif; font-size: 18px; letter-spacing: 2px; color: var(–faint); margin-bottom: 8px; }
+.es-sub { font-size: 12px; font-family: ‘IBM Plex Mono’, monospace; line-height: 1.8; max-width: 280px; margin: 0 auto; }
+
+/* ── THRESHOLD PAGE ── */
+.thr-section { margin-bottom: 28px; }
+.thr-section-title { font-family: ‘Bebas Neue’, sans-serif; font-size: 18px; letter-spacing: 2px; color: var(–warn); margin-bottom: 6px; }
+.thr-section-sub { font-size: 12px; color: var(–muted); font-family: ‘IBM Plex Mono’, monospace; margin-bottom: 14px; line-height: 1.7; }
+.thr-card { background: var(–surface); border: 1px solid var(–border); border-radius: 6px; padding: 14px; margin-bottom: 10px; }
+.thr-card-title { font-family: ‘Bebas Neue’, sans-serif; font-size: 14px; letter-spacing: 1.5px; color: var(–text); margin-bottom: 10px; }
+.thr-row { display: flex; align-items: center; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(–faint); }
+.thr-row:last-child { border-bottom: none; }
+.thr-label { font-size: 11px; color: var(–muted); font-family: ‘IBM Plex Mono’, monospace; }
+.thr-val { font-family: ‘Bebas Neue’, sans-serif; font-size: 16px; }
+.thr-good { color: var(–good); } .thr-warn { color: var(–warn); } .thr-bad { color: var(–danger); }
+.thr-note { font-size: 10px; color: var(–muted); font-family: ‘IBM Plex Mono’, monospace; margin-top: 6px; font-style: italic; line-height: 1.5; }
+.source-box { background: var(–surface); border: 1px solid var(–border); border-radius: 6px; padding: 14px; margin-bottom: 12px; }
+.source-title { font-family: ‘IBM Plex Mono’, monospace; font-size: 10px; color: var(–accent); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+.source-text { font-size: 12px; color: var(–text); line-height: 1.8; }
+.source-text strong { color: var(–accent); }
+
+/* ── COMPARE ── */
+.vs-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(–border); border-radius: 8px; overflow: hidden; border: 1px solid var(–border); margin-bottom: 12px; }
+.vs-cell { background: var(–surface2); padding: 16px 14px; }
+.vs-label { font-family: ‘IBM Plex Mono’, monospace; font-size: 9px; color: var(–muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+.vs-big { font-family: ‘Bebas Neue’, sans-serif; font-size: 36px; line-height: 1; }
+.vs-sub { font-size: 10px; color: var(–muted); font-family: ‘IBM Plex Mono’, monospace; margin-top: 4px; line-height: 1.5; }
+
+/* ── BOTTOM TAB BAR ── */
+.bottom-nav {
+height: var(–tab-h); background: var(–surface); border-top: 1px solid var(–border);
+display: flex; flex-shrink: 0; padding-bottom: env(safe-area-inset-bottom, 0);
+}
+.nav-tab {
+flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+background: none; border: none; color: var(–muted); cursor: pointer; gap: 3px;
+border-top: 2px solid transparent; transition: all 0.15s; padding: 6px 2px;
+}
+.nav-tab.act-hl { color: var(–accent); border-top-color: var(–accent); }
+.nav-tab.act-factory { color: var(–factory); border-top-color: var(–factory); }
+.nav-tab.act-compare { color: var(–good); border-top-color: var(–good); }
+.nav-tab.act-thresholds { color: var(–warn); border-top-color: var(–warn); }
+.nav-tab.act-dev { color: var(–muted); border-top-color: var(–muted); }
+.nav-icon { font-size: 20px; line-height: 1; }
+.nav-label { font-family: ‘IBM Plex Mono’, monospace; font-size: 8px; letter-spacing: 0.5px; text-transform: uppercase; }
+
+/* ── MISC ── */
+.hidden { display: none !important; }
+.ai-narrative { font-size: 12px; line-height: 1.8; color: var(–text); }
+.ai-narrative strong { color: var(–accent); }
+.rp { display: inline-block; padding: 2px 7px; border-radius: 3px; font-size: 10px; font-family: ‘IBM Plex Mono’, monospace; }
+.rp-e { background: rgba(75,200,122,0.15); color: var(–good); }
+.rp-g { background: rgba(200,168,75,0.15); color: var(–accent); }
+.rp-p { background: rgba(200,75,75,0.15); color: var(–danger); }
+</style>
+
+</head>
+<body>
+<div class="app">
+
+<!-- ══ PAGE: HANDLOADS ══ -->
+
+<div class="page active" id="page-hl">
+  <div class="page-header">
+    <div class="page-header-title">Handloads</div>
+    <div class="header-stat"><div class="header-stat-val" id="shl">0</div><div class="header-stat-label">Sessions</div></div>
+  </div>
+  <div class="subtab-bar">
+    <button class="stab act" id="hls-list" onclick="sideTab('hl','list',this)">Sessions</button>
+    <button class="stab" id="hls-new" onclick="sideTab('hl','new',this)">+ New Load</button>
+    <button class="stab" id="hls-overview" onclick="sideTab('hl','overview',this)">Overview</button>
+    <button class="stab" id="hls-byvar" onclick="sideTab('hl','byvar',this)">By Variable</button>
+  </div>
+
+  <!-- SESSION LIST -->
+
+  <div class="panel" id="hl-panel-list">
+    <div id="hl-list"></div>
+  </div>
+
+  <!-- NEW LOAD FORM -->
+
+  <div class="panel hidden" id="hl-panel-new">
+    <div class="fs"><div class="fs-title">Session Info</div>
+      <div class="fld"><label>Session Name</label><input type="text" id="h-name" placeholder="e.g. Duplex Test #1"></div>
+      <div class="fr2">
+        <div class="fld"><label>Date</label><input type="date" id="h-date"></div>
+        <div class="fld"><label>Gun</label><input type="text" id="h-gun" placeholder="Beretta A400"></div>
+      </div>
+      <div class="fr2">
+        <div class="fld"><label>Choke</label><select id="h-choke"><option value="">Select</option><option>Cylinder</option><option>Improved Cylinder</option><option>Modified</option><option>Improved Modified</option><option>Full</option><option>Extra Full</option><option>Custom</option></select></div>
+        <div class="fld"><label>Distance (yds)</label><input type="number" id="h-dist" placeholder="40" inputmode="numeric"></div>
+      </div>
+      <div class="fr2">
+        <div class="fld"><label>Target Species</label><select id="h-species"><option value="duck_small">Teal</option><option value="duck_medium">Widgeon / Gadwall</option><option value="duck_large" selected>Mallard / Pintail</option><option value="goose">Geese</option></select></div>
+        <div class="fld"><label>Total Pellets in Load</label><input type="number" id="h-total" placeholder="168" inputmode="numeric"></div>
+      </div>
+    </div>
+    <div class="fs"><div class="fs-title">Hull & Primer</div>
+      <div class="fr2">
+        <div class="fld"><label>Hull Brand</label><input type="text" id="h-hull" placeholder="Cheddite"></div>
+        <div class="fld"><label>Gauge / Length</label><select id="h-gauge"><option>12ga 3"</option><option>12ga 3.5"</option><option>12ga 2.75"</option><option>20ga 3"</option><option>20ga 2.75"</option></select></div>
+      </div>
+      <div class="fr2">
+        <div class="fld"><label>Primer</label><input type="text" id="h-primer" placeholder="CCI 209M"></div>
+        <div class="fld"><label>Crimp</label><select id="h-crimp"><option>Fold - 8pt</option><option>Fold - 6pt</option><option>Roll Crimp</option></select></div>
+      </div>
+    </div>
+    <div class="fs"><div class="fs-title">Powder & Wad</div>
+      <div class="fr2">
+        <div class="fld"><label>Powder</label><input type="text" id="h-powder" placeholder="Longshot"></div>
+        <div class="fld"><label>Charge (gr)</label><input type="number" id="h-charge" placeholder="33.0" step="0.1" inputmode="decimal"></div>
+      </div>
+      <div class="fld"><label>Wad</label><input type="text" id="h-wad" placeholder="BPI BPGS"></div>
+    </div>
+    <div class="fs"><div class="fs-title">Shot Payload</div>
+      <div class="fld"><label>Load Type</label><select id="h-ltype" onchange="hlDuplex()"><option value="single">Single Layer</option><option value="duplex">Duplex (Two Layers)</option></select></div>
+      <div class="fr2">
+        <div class="fld"><label>Shot Material</label><select id="h-s1mat"><option>Bismuth</option><option>Steel</option><option>TSS</option><option>Tungsten-Iron</option><option>Tungsten-Matrix</option><option>Lead</option></select></div>
+        <div class="fld"><label>Shot Size</label><input type="text" id="h-s1sz" placeholder="BB, #2, #4"></div>
+      </div>
+      <div class="fr2">
+        <div class="fld"><label>Weight (oz)</label><input type="number" id="h-s1wt" placeholder="1.25" step="0.0625" inputmode="decimal"></div>
+        <div class="fld"><label>Position</label><select id="h-s1pos"><option>Single</option></select></div>
+      </div>
+      <div id="h-dup" class="hidden">
+        <div class="dup-divider"></div>
+        <div class="fr2">
+          <div class="fld"><label>Shot 2 Material</label><select id="h-s2mat"><option>Steel</option><option>Bismuth</option><option>TSS</option><option>Tungsten-Iron</option><option>Lead</option></select></div>
+          <div class="fld"><label>Shot 2 Size</label><input type="text" id="h-s2sz" placeholder="#2, #4"></div>
+        </div>
+        <div class="fr2">
+          <div class="fld"><label>Weight (oz)</label><input type="number" id="h-s2wt" placeholder="0.75" step="0.0625" inputmode="decimal"></div>
+          <div class="fld"><label>Position</label><select id="h-s2pos"><option>Top</option><option>Bottom (on wad)</option></select></div>
+        </div>
+      </div>
+    </div>
+    <div class="fs"><div class="fs-title">Pattern Papers (3–10 rounds)</div>
+      <div class="upz" id="h-upz" onclick="document.getElementById('h-img-inp').click()" ondragover="dov(event,'h-upz')" ondragleave="dlv('h-upz')" ondrop="ddrop(event,'h')">
+        <div class="upz-icon">📸</div>
+        <div class="upz-txt">Tap to add pattern board photos<br><strong style="color:var(--accent)">3–10 rounds per load</strong><br>Each photo = one fired round</div>
+      </div>
+      <input type="file" id="h-img-inp" accept="image/*" multiple onchange="addPapers(event,'h')">
+      <div id="h-paper-grid" class="paper-grid"></div>
+      <div id="h-paper-count" class="paper-count"></div>
+      <div id="h-ai-section" class="hidden" style="margin-top:12px;">
+        <button class="btn btn-sm" onclick="analyzeAllPapers('h')" id="h-abtn">Analyze All Papers with AI</button>
+        <div class="aip hidden" id="h-aip">
+          <div class="aip-title">AI Multi-Round Pattern Analysis</div>
+          <div id="h-air"></div>
+        </div>
+      </div>
+    </div>
+    <div class="fs"><div class="fs-title">Additional Info</div>
+      <div class="fr2">
+        <div class="fld"><label>Velocity (fps)</label><input type="number" id="h-vel" placeholder="1350" inputmode="numeric"></div>
+        <div class="fld"><label>Pressure (PSI)</label><input type="number" id="h-psi" placeholder="opt." inputmode="numeric"></div>
+      </div>
+      <div class="fld"><label>Distribution (1=center heavy · 10=even)</label>
+        <div class="rg"><input type="range" id="h-distr" min="1" max="10" value="5" oninput="document.getElementById('h-dv').textContent=this.value"><div class="rv" id="h-dv">5</div></div>
+      </div>
+      <div class="fld"><label>Symmetry (1=biased · 10=centered)</label>
+        <div class="rg"><input type="range" id="h-sym" min="1" max="10" value="5" oninput="document.getElementById('h-sv').textContent=this.value"><div class="rv" id="h-sv">5</div></div>
+      </div>
+      <div class="fld"><label>Fliers Observed</label><select id="h-fliers"><option value="none">None</option><option value="few">Few (1–3)</option><option value="moderate">Moderate (4–8)</option><option value="many">Many (9+)</option></select></div>
+    </div>
+    <div class="fs"><div class="fs-title">Notes</div><textarea id="h-notes" placeholder="Observations, conditions, felt recoil..."></textarea></div>
+    <button class="btn" onclick="saveHL()">Save Handload Session</button>
+    <div style="height:20px;"></div>
+  </div>
+
+  <!-- OVERVIEW -->
+
+  <div class="panel hidden" id="hl-panel-overview"></div>
+  <!-- BY VARIABLE -->
+  <div class="panel hidden" id="hl-panel-byvar"></div>
+</div>
+
+<!-- ══ PAGE: FACTORY ══ -->
+
+<div class="page" id="page-factory">
+  <div class="page-header">
+    <div class="page-header-title f">Factory Loads</div>
+    <div class="header-stat"><div class="header-stat-val f" id="sfac">0</div><div class="header-stat-label">Sessions</div></div>
+  </div>
+  <div class="subtab-bar">
+    <button class="stab act-f" id="fs-list" onclick="sideTab('fac','list',this)">Sessions</button>
+    <button class="stab" id="fs-new" onclick="sideTab('fac','new',this)">+ New Test</button>
+    <button class="stab" id="fs-overview" onclick="sideTab('fac','overview',this)">Overview</button>
+    <button class="stab" id="fs-bybrand" onclick="sideTab('fac','bybrand',this)">By Brand</button>
+  </div>
+
+  <div class="panel" id="fac-panel-list"><div id="fac-list"></div></div>
+
+  <div class="panel hidden ff" id="fac-panel-new">
+    <div class="fs"><div class="fs-title f">Session Info</div>
+      <div class="fld"><label>Session Name</label><input type="text" id="f-name" placeholder="Federal Black Cloud #2 Test"></div>
+      <div class="fr2">
+        <div class="fld"><label>Date</label><input type="date" id="f-date"></div>
+        <div class="fld"><label>Gun</label><input type="text" id="f-gun" placeholder="Beretta A400"></div>
+      </div>
+      <div class="fr2">
+        <div class="fld"><label>Choke</label><select id="f-choke"><option value="">Select</option><option>Cylinder</option><option>Improved Cylinder</option><option>Modified</option><option>Improved Modified</option><option>Full</option><option>Extra Full</option><option>Custom</option></select></div>
+        <div class="fld"><label>Distance (yds)</label><input type="number" id="f-dist" placeholder="40" inputmode="numeric"></div>
+      </div>
+      <div class="fr2">
+        <div class="fld"><label>Target Species</label><select id="f-species"><option value="duck_small">Teal</option><option value="duck_medium">Widgeon / Gadwall</option><option value="duck_large" selected>Mallard / Pintail</option><option value="goose">Geese</option></select></div>
+        <div class="fld"><label>Total Pellets in Load</label><input type="number" id="f-total" placeholder="128" inputmode="numeric"></div>
+      </div>
+    </div>
+    <div class="fs"><div class="fs-title f">Ammunition Details</div>
+      <div class="fld"><label>Brand</label><input type="text" id="f-brand" placeholder="Federal, Bismuth Cartridge..."></div>
+      <div class="fld"><label>Load Name / SKU</label><input type="text" id="f-loadname" placeholder="Black Cloud, Prairie Storm..."></div>
+      <div class="fr2">
+        <div class="fld"><label>Gauge / Length</label><select id="f-gauge"><option>12ga 3"</option><option>12ga 3.5"</option><option>12ga 2.75"</option><option>20ga 3"</option></select></div>
+        <div class="fld"><label>Price / Box</label><input type="text" id="f-price" placeholder="$34.99"></div>
+      </div>
+      <div class="fr2">
+        <div class="fld"><label>Shot Material</label><select id="f-smat"><option>Bismuth</option><option>Steel</option><option>TSS</option><option>Tungsten-Iron</option><option>Tungsten-Matrix</option><option>Bismuth/Steel Duplex</option><option>Heavyweight</option><option>Lead</option></select></div>
+        <div class="fld"><label>Shot Size</label><input type="text" id="f-ssz" placeholder="BB, #2, #4"></div>
+      </div>
+      <div class="fr2">
+        <div class="fld"><label>Shot Weight (oz)</label><input type="number" id="f-swt" placeholder="1.375" step="0.0625" inputmode="decimal"></div>
+        <div class="fld"><label>Rated Velocity (fps)</label><input type="number" id="f-rvel" placeholder="1450" inputmode="numeric"></div>
+      </div>
+      <div class="fld"><label>Wad Technology</label><input type="text" id="f-wad" placeholder="Flitecontrol, Standard..."></div>
+      <div class="fld"><label>Intended Application</label><select id="f-app"><option>Waterfowl - Ducks</option><option>Waterfowl - Geese</option><option>Turkey</option><option>Upland</option></select></div>
+    </div>
+    <div class="fs"><div class="fs-title f">Pattern Papers (3–10 rounds)</div>
+      <div class="upz fupz" id="f-upz" onclick="document.getElementById('f-img-inp').click()" ondragover="dov(event,'f-upz')" ondragleave="dlv('f-upz')" ondrop="ddrop(event,'f')">
+        <div class="upz-icon">📸</div>
+        <div class="upz-txt">Tap to add pattern board photos<br><strong style="color:var(--factory)">3–10 rounds per load</strong></div>
+      </div>
+      <input type="file" id="f-img-inp" accept="image/*" multiple onchange="addPapers(event,'f')">
+      <div id="f-paper-grid" class="paper-grid"></div>
+      <div id="f-paper-count" class="paper-count"></div>
+      <div id="f-ai-section" class="hidden" style="margin-top:12px;">
+        <button class="btn btn-f btn-sm" onclick="analyzeAllPapers('f')" id="f-abtn">Analyze All Papers with AI</button>
+        <div class="aip hidden" id="f-aip">
+          <div class="aip-title" style="color:var(--factory)">AI Multi-Round Pattern Analysis</div>
+          <div id="f-air"></div>
+        </div>
+      </div>
+    </div>
+    <div class="fs"><div class="fs-title f">Additional Info</div>
+      <div class="fld"><label>Chronographed Velocity (fps)</label><input type="number" id="f-vel" placeholder="optional" inputmode="numeric"></div>
+      <div class="fld"><label>Distribution (1=center heavy · 10=even)</label>
+        <div class="rg"><input type="range" class="fr" id="f-distr" min="1" max="10" value="5" oninput="document.getElementById('f-dv').textContent=this.value"><div class="rv f" id="f-dv">5</div></div>
+      </div>
+      <div class="fld"><label>Symmetry (1=biased · 10=centered)</label>
+        <div class="rg"><input type="range" class="fr" id="f-sym" min="1" max="10" value="5" oninput="document.getElementById('f-sv').textContent=this.value"><div class="rv f" id="f-sv">5</div></div>
+      </div>
+      <div class="fld"><label>Fliers</label><select id="f-fliers"><option value="none">None</option><option value="few">Few (1–3)</option><option value="moderate">Moderate (4–8)</option><option value="many">Many (9+)</option></select></div>
+      <div class="fld"><label>Value Rating</label><select id="f-val"><option value="5">★★★★★ Excellent</option><option value="4">★★★★ Good</option><option value="3">★★★ Fair</option><option value="2">★★ Poor</option><option value="1">★ Not worth it</option></select></div>
+    </div>
+    <div class="fs"><div class="fs-title f">Notes</div><textarea id="f-notes" placeholder="Impressions, would you buy again..."></textarea></div>
+    <button class="btn btn-f" onclick="saveFAC()">Save Factory Session</button>
+    <div style="height:20px;"></div>
+  </div>
+
+  <div class="panel hidden" id="fac-panel-overview"></div>
+  <div class="panel hidden" id="fac-panel-bybrand"></div>
+</div>
+
+<!-- ══ PAGE: HEAD-TO-HEAD ══ -->
+
+<div class="page" id="page-compare">
+  <div class="page-header"><div class="page-header-title g">Head-to-Head</div></div>
+  <div class="panel" id="cmp-area"></div>
+</div>
+
+<!-- ══ PAGE: STANDARDS ══ -->
+
+<div class="page" id="page-thresholds">
+  <div class="page-header"><div class="page-header-title w">Pattern Standards</div></div>
+  <div class="panel">
+    <div class="thr-section">
+      <div class="thr-section-title">Why do thresholds increase with bird toughness?</div>
+      <div class="source-box">
+        <div class="source-title">The Logic Behind the Numbers</div>
+        <div class="source-text">
+          Thresholds track <strong>bird toughness + penetration requirements</strong> — not bird size alone. Teal are fragile; almost any pellet hit is lethal. Mallards have dense feathering that requires pellets to reach vitals, not just surface-hit. You also need fringe coverage on a crossing bird. <strong>Geese drop to 60</strong> because you shoot BBB/T shot — each pellet individually is definitively lethal, so density matters less when energy is that high.
+        </div>
+      </div>
+
+```
+  <div class="thr-card">
+    <div class="thr-card-title">Teal — Small Ducks</div>
+    <div class="thr-row"><span class="thr-label">Pass</span><span class="thr-val thr-good">≥ 90 pellets</span></div>
+    <div class="thr-row"><span class="thr-label">Marginal</span><span class="thr-val thr-warn">70–89 pellets</span></div>
+    <div class="thr-row"><span class="thr-label">Cull</span><span class="thr-val thr-bad">< 70 pellets</span></div>
+    <div class="thr-note">Fragile bird — any solid hit is lethal. High pellet count from small shot (#4–6).</div>
+  </div>
+  <div class="thr-card">
+    <div class="thr-card-title">Widgeon / Gadwall — Medium Ducks</div>
+    <div class="thr-row"><span class="thr-label">Pass</span><span class="thr-val thr-good">≥ 100 pellets</span></div>
+    <div class="thr-row"><span class="thr-label">Marginal</span><span class="thr-val thr-warn">80–99 pellets</span></div>
+    <div class="thr-row"><span class="thr-label">Cull</span><span class="thr-val thr-bad">< 80 pellets</span></div>
+    <div class="thr-note">Moderate toughness. Need density for reliable penetration at all angles.</div>
+  </div>
+  <div class="thr-card">
+    <div class="thr-card-title">Mallard / Pintail — Large Ducks</div>
+    <div class="thr-row"><span class="thr-label">Pass</span><span class="thr-val thr-good">≥ 115 pellets</span></div>
+    <div class="thr-row"><span class="thr-label">Marginal</span><span class="thr-val thr-warn">90–114 pellets</span></div>
+    <div class="thr-row"><span class="thr-label">Cull</span><span class="thr-val thr-bad">< 90 pellets</span></div>
+    <div class="thr-note">Tough bird, dense feathers. Tom Roster minimum: 90 steel #2s. Needs fringe coverage too.</div>
+  </div>
+  <div class="thr-card">
+    <div class="thr-card-title">Geese</div>
+    <div class="thr-row"><span class="thr-label">Pass</span><span class="thr-val thr-good">≥ 60 pellets</span></div>
+    <div class="thr-row"><span class="thr-label">Marginal</span><span class="thr-val thr-warn">45–59 pellets</span></div>
+    <div class="thr-row"><span class="thr-label">Cull</span><span class="thr-val thr-bad">< 45 pellets</span></div>
+    <div class="thr-note">BBB/T/F shot — each pellet definitively lethal. Fewer needed because individual energy is so high. DU standard: 60+ hits.</div>
+  </div>
+  <div class="thr-card">
+    <div class="thr-card-title">Pattern % (Secondary Metric)</div>
+    <div class="thr-row"><span class="thr-label">Excellent</span><span class="thr-val thr-good">≥ 70%</span></div>
+    <div class="thr-row"><span class="thr-label">Acceptable</span><span class="thr-val thr-warn">55–69%</span></div>
+    <div class="thr-row"><span class="thr-label">Poor</span><span class="thr-val thr-bad">< 55%</span></div>
+    <div class="thr-note">40-yard industry standard. Always cross-check with absolute pellet count — % alone can mislead on low-payload loads.</div>
+  </div>
+  <div class="thr-card">
+    <div class="thr-card-title">Round-to-Round Consistency</div>
+    <div class="thr-row"><span class="thr-label">Consistent</span><span class="thr-val thr-good">Spread ≤ 15 hits</span></div>
+    <div class="thr-row"><span class="thr-label">Marginal</span><span class="thr-val thr-warn">Spread 16–25 hits</span></div>
+    <div class="thr-row"><span class="thr-label">Cull trigger</span><span class="thr-val thr-bad">Spread > 25 hits</span></div>
+    <div class="thr-note">High spread means unreliable load. A load swinging 60–110 hits is not a hunting load regardless of average.</div>
+  </div>
+</div>
+
+<div class="thr-section">
+  <div class="thr-section-title">3-Round Cull Logic</div>
+  <div class="source-box">
+    <div class="source-title">Cull at 3 Rounds If Any of These Are True</div>
+    <div class="source-text">
+      <strong>1.</strong> All 3 rounds below species threshold — zero of 3 reaching minimum means more rounds won't save it.<br><br>
+      <strong>2.</strong> Average below 50% — below the industry floor regardless of species.<br><br>
+      <strong>3.</strong> Spread > 25 pellets between rounds — too inconsistent to be a reliable hunting load.<br><br>
+      <strong>4.</strong> Systematic fliers in all 3 boards — structural load problem (deformation, wad, crimp) that won't self-correct.<br><br>
+      <strong>5.</strong> Consistent severe gap or void — choke/load interaction problem.
+    </div>
+  </div>
+  <div class="source-box">
+    <div class="source-title">Continue to Full Test When</div>
+    <div class="source-text">At least 2 of 3 rounds meet the marginal threshold for your species, average is ≥ 55%, and spread ≤ 20 pellets. The load has shown it can perform — more rounds confirm consistency.</div>
+  </div>
+</div>
+
+<div class="thr-section">
+  <div class="thr-section-title">Research Basis</div>
+  <div class="source-box">
+    <div class="source-title">Tom Roster — Non-Toxic Lethality Research</div>
+    <div class="source-text">Roster's decades of testing established ~<strong>90 steel #2 pellets in a 30" circle</strong> as the minimum for reliable lethality on large ducks at distance. His tables are the most-cited standard in non-toxic waterfowl ballistics.</div>
+  </div>
+  <div class="source-box">
+    <div class="source-title">Ducks Unlimited</div>
+    <div class="source-text">DU's published guidance: <strong>90–140 hits for ducks</strong> (species dependent) and <strong>60+ for geese</strong> at expected shooting range.</div>
+  </div>
+  <div class="source-box">
+    <div class="source-title">Industry Standard</div>
+    <div class="source-text">Universal standard: pattern % at <strong>40 yards in a 30" circle</strong>. <strong>70%+ = effective</strong> hunting performance. Below 55% is generally insufficient for clean kills at practical ranges.</div>
+  </div>
+</div>
+<div style="height:20px;"></div>
+```
+
+  </div>
+</div>
+
+<!-- ══ BOTTOM TAB BAR ══ -->
+
+<nav class="bottom-nav">
+  <button class="nav-tab act-hl" id="nav-hl" onclick="switchPage('hl')">
+    <span class="nav-icon">🎯</span><span class="nav-label">Handloads</span>
+  </button>
+  <button class="nav-tab" id="nav-factory" onclick="switchPage('factory')">
+    <span class="nav-icon">📦</span><span class="nav-label">Factory</span>
+  </button>
+  <button class="nav-tab" id="nav-compare" onclick="switchPage('compare')">
+    <span class="nav-icon">⚖️</span><span class="nav-label">Compare</span>
+  </button>
+  <button class="nav-tab" id="nav-thresholds" onclick="switchPage('thresholds')">
+    <span class="nav-icon">📋</span><span class="nav-label">Standards</span>
+  </button>
+  <button class="nav-tab" id="nav-dev" onclick="switchPage('dev')">
+    <span class="nav-icon">⚡</span><span class="nav-label">Dev/Test</span>
+  </button>
+</nav>
+
+<!-- ══ PAGE: DEV / STRESS TEST ══ -->
+
+<div class="page" id="page-dev">
+  <div class="page-header"><div class="page-header-title" style="color:#7a7568;">Dev / Test Panel</div></div>
+  <div class="panel">
+
+```
+<!-- ── BACKUP / RESTORE ── -->
+<div class="scard" style="margin-bottom:12px;">
+  <div class="scard-hd" style="color:#4ade80;">💾 Backup &amp; Restore</div>
+  <div class="scard-body">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);line-height:1.8;margin-bottom:14px;">
+      Export saves all sessions and calibration data to a <strong style="color:var(--text);">.json file</strong> you can store anywhere.<br>
+      Import restores from a previously exported file. <span style="color:var(--warn);">Import replaces all current data.</span>
+    </div>
+    <button class="btn" style="background:#4ade80;border-color:#4ade80;color:#000;" onclick="exportData()">⬇ Export All Data to JSON</button>
+    <div style="margin-top:10px;">
+      <label style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;display:block;margin-bottom:6px;">Restore from backup file</label>
+      <input type="file" id="import-file" accept=".json" style="display:none;" onchange="importData(event)">
+      <button class="btn btn-outline" onclick="document.getElementById('import-file').click()">⬆ Import from JSON</button>
+    </div>
+    <div id="backup-status" style="margin-top:10px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);"></div>
+  </div>
+</div>
+
+<div class="scard" style="margin-bottom:12px;">
+  <div class="scard-hd" style="color:var(--accent);">Load Real Pattern Data</div>
+  <div class="scard-body">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);line-height:1.8;margin-bottom:14px;">
+      Injects <strong style="color:var(--text);">14 real sessions</strong> (9 handloads + 5 factory) drawn from published pattern test data.<br>
+      Sources: Outdoor Life, Ultimate Pheasant Hunting Forum, Refuge Forums, Shotgun World.
+    </div>
+    <button class="btn" onclick="stressInject()">⚡ Inject 14 Real Test Sessions</button>
+    <button class="btn btn-outline" style="margin-top:8px;" onclick="clearAllData()">🗑 Clear All Data</button>
+  </div>
+</div>
+
+<div class="scard" style="margin-bottom:12px;">
+  <div class="scard-hd" style="color:var(--muted);">Coverage</div>
+  <div class="scard-body" style="font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.9;color:var(--muted);">
+    <span style="color:var(--good);">PASS</span> — Boss #4 Bi 126 avg · Boss #5 Bi 143 avg · Steel+TSS duplex 157 avg · TSS+Bi duplex 142 avg<br>
+    <span style="color:var(--good);">PASS (factory)</span> — Federal Speed-Shok 125 avg · Winchester Bismuth 160 avg · Winchester Double Shot 148 avg · Kent #4 Bi 126 avg<br>
+    <span style="color:var(--warn);">MARGINAL</span> — Bi/Steel duplex 101 avg · Goose load 59.8 avg (just below 60 threshold)<br>
+    <span style="color:var(--danger);">CULL</span> — Unbuffered bismuth spread=27 · Cylinder bore steel avg 37% · HEVI-Bismuth 37% all rounds fail
+  </div>
+</div>
+
+<div class="scard">
+  <div class="scard-hd" style="color:var(--muted);">Inject Log</div>
+  <div style="background:#000;border-radius:4px;padding:12px;font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.8;color:var(--muted);min-height:80px;max-height:260px;overflow-y:auto;" id="dev-log">Ready.</div>
+</div>
+
+<!-- ── AI CALIBRATION LOG ── -->
+<div class="scard" style="margin-top:14px;">
+  <div class="scard-hd" style="color:#8b7cf8;">🎯 AI Counter Calibration Log</div>
+  <div class="scard-body">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);line-height:1.7;margin-bottom:14px;">
+      After each session, enter your hand count vs the AI count for any round to build an accuracy baseline. Tracks running error rate over time.
+    </div>
+
+    <!-- Entry form -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
+      <div>
+        <label style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;display:block;margin-bottom:4px;">Session Name</label>
+        <input id="cal-session" type="text" placeholder="e.g. Boss #4 Bi R2" style="width:100%;box-sizing:border-box;background:var(--input-bg);border:1px solid var(--border);border-radius:4px;padding:8px;color:var(--text);font-family:'IBM Plex Mono',monospace;font-size:12px;">
+      </div>
+      <div>
+        <label style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;display:block;margin-bottom:4px;">Shot Size</label>
+        <input id="cal-shotsize" type="text" placeholder="e.g. #4 Bi" style="width:100%;box-sizing:border-box;background:var(--input-bg);border:1px solid var(--border);border-radius:4px;padding:8px;color:var(--text);font-family:'IBM Plex Mono',monospace;font-size:12px;">
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
+      <div>
+        <label style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;display:block;margin-bottom:4px;">Hand Count</label>
+        <input id="cal-hand" type="number" inputmode="numeric" placeholder="Your count" style="width:100%;box-sizing:border-box;background:var(--input-bg);border:1px solid var(--border);border-radius:4px;padding:8px;color:var(--text);font-family:'IBM Plex Mono',monospace;font-size:14px;">
+      </div>
+      <div>
+        <label style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;display:block;margin-bottom:4px;">AI Count</label>
+        <input id="cal-ai" type="number" inputmode="numeric" placeholder="AI count" style="width:100%;box-sizing:border-box;background:var(--input-bg);border:1px solid var(--border);border-radius:4px;padding:8px;color:var(--text);font-family:'IBM Plex Mono',monospace;font-size:14px;">
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px;">
+      <div>
+        <label style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;display:block;margin-bottom:4px;">Paper Color</label>
+        <select id="cal-paper" style="width:100%;box-sizing:border-box;background:var(--input-bg);border:1px solid var(--border);border-radius:4px;padding:8px;color:var(--text);font-family:'IBM Plex Mono',monospace;font-size:12px;">
+          <option value="">Select...</option>
+          <option value="White">White</option>
+          <option value="Black">Black</option>
+          <option value="Black (inverted)">Black (inverted)</option>
+          <option value="Kraft/Buff">Kraft/Buff</option>
+          <option value="Red Rosin">Red Rosin</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <div>
+        <label style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;display:block;margin-bottom:4px;">Light Conditions</label>
+        <select id="cal-light" style="width:100%;box-sizing:border-box;background:var(--input-bg);border:1px solid var(--border);border-radius:4px;padding:8px;color:var(--text);font-family:'IBM Plex Mono',monospace;font-size:12px;">
+          <option value="">Select...</option>
+          <option value="Overcast">Overcast</option>
+          <option value="Bright Sun">Bright Sun</option>
+          <option value="Open Shade">Open Shade</option>
+          <option value="Indoor">Indoor</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn" style="background:#8b7cf8;border-color:#8b7cf8;" onclick="calLog()">+ Log Calibration Entry</button>
+
+    <!-- Summary stats -->
+    <div id="cal-summary" style="margin-top:14px;"></div>
+
+    <!-- Entries table -->
+    <div id="cal-table" style="margin-top:10px;"></div>
+
+    <button class="btn btn-outline" style="margin-top:10px;font-size:10px;padding:6px 12px;" onclick="calClear()">Clear Calibration Data</button>
+  </div>
+</div>
+
+<div style="height:20px;"></div>
+```
+
+  </div>
+</div>
+
+</div><!-- /.app -->
+<script>
+let HLS = JSON.parse(localStorage.getItem('pl-hl') || '[]');
+let FACS = JSON.parse(localStorage.getItem('pl-fac') || '[]');
+let selHL = null, selFAC = null;
+let papers = { h: [], f: [] }; // [{dataUrl, file}]
+
+// ─── SPECIES THRESHOLDS ───────────────────────────────────────────────────────
+const THRESHOLDS = {
+duck_small:  { pass: 90,  marginal: 70,  name: ‘Small Ducks’ },
+duck_medium: { pass: 100, marginal: 80,  name: ‘Medium Ducks’ },
+duck_large:  { pass: 115, marginal: 90,  name: ‘Large Ducks (Mallard)’ },
+goose:       { pass: 60,  marginal: 45,  name: ‘Geese’ },
+};
+
+const PCT_PASS = 70;
+const PCT_MARGINAL = 55;
+const CULL_SPREAD = 25;
+const CULL_AVG_FLOOR = 50;
+
+document.addEventListener(‘DOMContentLoaded’, () => {
+const t = new Date().toISOString().split(‘T’)[0];
+document.getElementById(‘h-date’).value = t;
+document.getElementById(‘f-date’).value = t;
+renderAll();
+calRender();
+});
+
+function persist() {
+localStorage.setItem(‘pl-hl’, JSON.stringify(HLS));
+localStorage.setItem(‘pl-fac’, JSON.stringify(FACS));
+renderAll();
+}
+
+// ─── NAV ─────────────────────────────────────────────────────────────────────
+function switchPage(p) {
+document.querySelectorAll(’.page’).forEach(x => x.classList.remove(‘active’));
+document.querySelectorAll(’.nav-tab’).forEach(x => x.className = ‘nav-tab’);
+document.getElementById(‘page-’ + p).classList.add(‘active’);
+document.getElementById(‘nav-’ + p).classList.add(‘act-’ + p);
+if (p === ‘compare’) renderCompare();
+}
+
+function sideTab(pg, tab, btn) {
+const pageId = pg === ‘hl’ ? ‘page-hl’ : ‘page-factory’;
+document.querySelectorAll(’#’ + pageId + ’ .stab’).forEach(b => b.classList.remove(‘act’,‘act-f’));
+btn.classList.add(pg === ‘hl’ ? ‘act’ : ‘act-f’);
+const panels = pg === ‘hl’
+? [‘list’,‘new’,‘overview’,‘byvar’]
+: [‘list’,‘new’,‘overview’,‘bybrand’];
+panels.forEach(t => {
+const el = document.getElementById(pg + ‘-panel-’ + t);
+if (el) el.classList.toggle(‘hidden’, t !== tab);
+});
+if (tab === ‘overview’) { if (pg===‘hl’) renderHLOverview(); else renderFACOverview(); }
+if (tab === ‘byvar’) renderHLByVar();
+if (tab === ‘bybrand’) renderFACByBrand();
+}
+
+function mainTab(pg, tab, btn) {
+// Legacy stub — navigation now handled by sideTab
+}
+
+// ─── DUPLEX ───────────────────────────────────────────────────────────────────
+function hlDuplex() {
+const d = document.getElementById(‘h-ltype’).value === ‘duplex’;
+document.getElementById(‘h-dup’).classList.toggle(‘hidden’, !d);
+document.getElementById(‘h-s1pos’).innerHTML = d ? ‘<option>Bottom (on wad)</option><option>Top</option>’ : ‘<option>Single</option>’;
+}
+
+// ─── DRAG/DROP ────────────────────────────────────────────────────────────────
+function dov(e, id) { e.preventDefault(); document.getElementById(id).classList.add(‘over’); }
+function dlv(id) { document.getElementById(id).classList.remove(‘over’); }
+function ddrop(e, p) {
+e.preventDefault(); dlv(p + ‘-upz’);
+const files = Array.from(e.dataTransfer.files).filter(f => f.type.startsWith(‘image/’));
+if (files.length) processPaperFiles(files, p);
+}
+
+// ─── MULTI-PAPER HANDLING ─────────────────────────────────────────────────────
+function addPapers(e, p) {
+const files = Array.from(e.target.files);
+processPaperFiles(files, p);
+e.target.value = ‘’;
+}
+
+function processPaperFiles(files, p) {
+const remaining = 10 - papers[p].length;
+const toAdd = files.slice(0, remaining);
+let loaded = 0;
+toAdd.forEach(file => {
+const reader = new FileReader();
+reader.onload = ev => {
+papers[p].push({ dataUrl: ev.target.result, file });
+loaded++;
+if (loaded === toAdd.length) renderPaperGrid(p);
+};
+reader.readAsDataURL(file);
+});
+}
+
+function removePaper(p, idx) {
+papers[p].splice(idx, 1);
+renderPaperGrid(p);
+}
+
+function renderPaperGrid(p) {
+const grid = document.getElementById(p + ‘-paper-grid’);
+const countEl = document.getElementById(p + ‘-paper-count’);
+const aiSection = document.getElementById(p + ‘-ai-section’);
+const count = papers[p].length;
+
+grid.innerHTML = papers[p].map((paper, i) => ` <div class="paper-thumb"> <img src="${paper.dataUrl}" alt="Round ${i+1}" onclick="showImg('${paper.dataUrl}')" style="cursor:pointer;"> <div class="paper-thumb-label">Round ${i+1}${paper.aiHits ? ' · ' + paper.aiHits + ' hits' : ''}</div> <button class="paper-remove" onclick="removePaper('${p}',${i})">×</button> </div>`).join(’’);
+
+if (count === 0) {
+countEl.textContent = ‘’;
+aiSection.classList.add(‘hidden’);
+return;
+}
+
+countEl.textContent = `${count} round${count>1?'s':''} loaded${count < 3 ? ' — need ' + (3-count) + ' more for minimum validity' : count >= 10 ? ' — maximum reached' : ' — ready to analyze'}`;
+countEl.className = ‘paper-count’ + (count >= 10 ? ’ full’ : ‘’);
+
+if (count >= 3) aiSection.classList.remove(‘hidden’);
+else aiSection.classList.add(‘hidden’);
+}
+
+function showImg(dataUrl) {
+const w = window.open(’’);
+w.document.write(`<img src="${dataUrl}" style="max-width:100%;max-height:100vh;background:#000;">`);
+}
+
+// ─── AI ANALYSIS — AI counts pellets from images, no manual entry ─────────────
+async function analyzeAllPapers(p) {
+if (papers[p].length < 3) { alert(‘Add at least 3 pattern board photos first.’); return; }
+
+const btn = document.getElementById(p + ‘-abtn’);
+const panel = document.getElementById(p + ‘-aip’);
+const result = document.getElementById(p + ‘-air’);
+btn.disabled = true; btn.textContent = ‘Analyzing…’;
+panel.classList.remove(‘hidden’);
+result.innerHTML = `<div class="analyzing"><div class="dp"><span></span><span></span><span></span></div>Counting pellets and analyzing ${papers[p].length} pattern boards...</div>`;
+
+const species = document.getElementById(p === ‘h’ ? ‘h-species’ : ‘f-species’).value;
+const thr = THRESHOLDS[species];
+const distance = document.getElementById(p === ‘h’ ? ‘h-dist’ : ‘f-dist’).value || 40;
+const choke = document.getElementById(p === ‘h’ ? ‘h-choke’ : ‘f-choke’).value;
+const roundCount = papers[p].length;
+
+let loadCtx = ‘’;
+if (p === ‘h’) {
+const isDup = document.getElementById(‘h-ltype’).value === ‘duplex’;
+loadCtx = `Handload: ${document.getElementById('h-s1mat').value} ${document.getElementById('h-s1sz').value}${isDup?' / '+document.getElementById('h-s2mat').value+' '+document.getElementById('h-s2sz').value:''}`;
+} else {
+loadCtx = `Factory: ${document.getElementById('f-brand').value} ${document.getElementById('f-loadname').value}, ${document.getElementById('f-smat').value} ${document.getElementById('f-ssz').value}`;
+}
+
+const prompt = `You are an expert shotshell pattern analyst. You are analyzing ${roundCount} pattern board photographs. The images are provided in order: Round 1, Round 2, etc.
+
+Load: ${loadCtx}
+Choke: ${choke} | Distance: ${distance} yards | Target species: ${thr.name}
+
+THRESHOLDS:
+
+- PASS: avg ≥ ${thr.pass} pellets in 30” circle
+- MARGINAL: avg ${thr.marginal}–${thr.pass-1} pellets
+- CULL: avg < ${thr.marginal} pellets
+- Also cull if: spread between rounds > ${CULL_SPREAD} pellet-% points, OR consistent severe gaps/fliers across all rounds
+
+YOUR PRIMARY TASK — COUNT PELLETS FROM EACH IMAGE:
+For each pattern board photo, carefully count or estimate the number of visible pellet strikes within the 30-inch circle. Use the circle boundary visible on the target as your guide. Count holes/marks methodically (quadrant by quadrant if needed for dense patterns).
+
+RESPOND IN THIS EXACT FORMAT — start your response with a JSON block, then your narrative analysis:
+
+```json
+{
+“rounds”: [
+{“round”: 1, “hits”: 94, “density”: “moderate”, “distribution”: “even”, “symmetry”: “centered”, “fliers”: “none”},
+{“round”: 2, “hits”: 88, “density”: “moderate”, “distribution”: “center-heavy”, “symmetry”: “centered”, “fliers”: “few”}
+],
+“avgHits”: 91,
+“spread”: 6,
+“sd”: 3,
+“verdict”: “CONTINUE TESTING”,
+“verdictReason”: “2 of 2 rounds meet the ${thr.marginal} pellet marginal threshold. Load shows promise.”
+}
+```
+
+Valid verdict values: “PASS”, “CULL”, “CONTINUE TESTING”, “MARGINAL”
+
+- Use “CONTINUE TESTING” only at exactly 3 rounds when the load is worth shooting more of
+- Use “PASS”, “MARGINAL”, or “CULL” for 4+ rounds or when a 3-round result is definitive
+
+After the JSON, provide:
+**PER-ROUND BREAKDOWN** — one line per round with your count and key observation
+**AGGREGATE PATTERN QUALITY** — density, distribution, symmetry, consistency across rounds
+**VERDICT** — restate verdict and primary reason
+**ONE RECOMMENDATION** — single most impactful change to improve this load
+
+Be decisive. This system exists to make efficient cull decisions.`;
+
+try {
+const content = [
+…papers[p].map(paper => ({
+type: ‘image’,
+source: { type: ‘base64’, media_type: paper.file.type || ‘image/jpeg’, data: paper.dataUrl.split(’,’)[1] }
+})),
+{ type: ‘text’, text: prompt }
+];
+
+```
+const res = await fetch('https://api.anthropic.com/v1/messages', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ model: 'claude-sonnet-4-20250514', max_tokens: 1800, messages: [{ role: 'user', content }] })
+});
+const data = await res.json();
+const rawText = data.content?.map(b => b.text||'').join('') || '';
+
+// Parse JSON block from response
+let parsed = null;
+const jsonMatch = rawText.match(/```json\s*([\s\S]*?)```/);
+if (jsonMatch) {
+  try { parsed = JSON.parse(jsonMatch[1]); } catch(e) {}
+}
+
+// Apply AI hit counts back to paper objects for thumbnail display
+if (parsed?.rounds) {
+  parsed.rounds.forEach((r, i) => {
+    if (papers[p][i]) papers[p][i].aiHits = r.hits;
+  });
+  renderPaperGrid(p); // refresh thumbnails with hit counts
+}
+
+// Derive stats from parsed data or fall back to regex
+const aiAvgHits = parsed?.avgHits || 0;
+const aiSpread = parsed?.spread || 0;
+const aiSd = parsed?.sd || 0;
+const verdictRaw = (parsed?.verdict || '').toUpperCase();
+const verdict = verdictRaw || 'PENDING';
+const vClass = verdict === 'CULL' ? 'verdict-cull' : (verdict === 'PASS') ? 'verdict-pass' : verdict === 'CONTINUE TESTING' ? 'verdict-pass' : 'verdict-marginal';
+
+// Strip the json block from narrative
+const narrative = rawText.replace(/```json[\s\S]*?```/, '').trim();
+
+result.innerHTML = `
+  <div class="verdict-box ${vClass}" style="margin-bottom:10px;">
+    <div class="verdict-label">${verdict}</div>
+    <div class="verdict-text" style="font-size:10px;margin-top:3px;">${roundCount === 3 ? '3-round early assessment' : roundCount+'-round verdict'} · ${thr.name} · AI-counted avg ${aiAvgHits} hits · spread ±${aiSpread}</div>
+  </div>
+  <div style="font-size:11px;line-height:1.8;">${narrative.replace(/\n/g,'<br>').replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>')}</div>`;
+
+// Store stats for save function to consume
+const totalPelletsEl = document.getElementById(p === 'h' ? 'h-total' : 'f-total');
+window['pendingStats_' + p] = {
+  verdict: verdict.toLowerCase().replace(' ', '_'),
+  avgHits: aiAvgHits,
+  spread: aiSpread,
+  sd: aiSd,
+  paperHits: parsed?.rounds?.map(r => r.hits) || [],
+  totalPellets: parseInt(totalPelletsEl?.value) || 0
+};
+```
+
+} catch(err) {
+result.innerHTML = `<span style="color:var(--danger)">Analysis failed: ${err.message}</span>`;
+}
+
+btn.disabled = false; btn.textContent = ‘Re-analyze All Papers’;
+}
+
+// ─── COMPUTE SESSION STATS (from AI output stored in pendingStats) ────────────
+function computeSessionStats(p) {
+const pending = window[‘pendingStats_’ + p];
+if (pending) {
+return {
+avgHits: pending.avgHits || 0,
+avgPct: pending.totalPellets > 0 ? Math.round((pending.avgHits / pending.totalPellets) * 100) : 0,
+spread: pending.spread || 0,
+sd: pending.sd || 0,
+paperHits: pending.paperHits || []
+};
+}
+return { avgHits: 0, avgPct: 0, spread: 0, sd: 0, paperHits: [] };
+}
+
+function getVerdict(avgHits, avgPct, spread, species, roundCount) {
+const thr = THRESHOLDS[species] || THRESHOLDS.duck_large;
+if (roundCount === 0 || avgHits === 0) return ‘pending’;
+// Cull conditions
+if (avgPct < CULL_AVG_FLOOR) return ‘cull’;
+if (spread > CULL_SPREAD && roundCount >= 3) return ‘cull’;
+if (avgHits < thr.marginal) return ‘cull’;
+// Pass conditions
+if (avgHits >= thr.pass && avgPct >= PCT_PASS && spread <= 15) return ‘pass’;
+// Marginal
+return ‘marginal’;
+}
+
+// ─── SAVE HANDLOAD ────────────────────────────────────────────────────────────
+function saveHL() {
+const name = document.getElementById(‘h-name’).value.trim();
+if (!name) { alert(‘Enter a session name.’); return; }
+const species = document.getElementById(‘h-species’).value;
+const isDup = document.getElementById(‘h-ltype’).value === ‘duplex’;
+const stats = computeSessionStats(‘h’);
+const pending = window[‘pendingStats_h’];
+const verdict = pending ? pending.verdict.replace(’_’,’ ’) : ‘pending’;
+const paperHits = stats.paperHits;
+const totalPelletsH = parseInt(document.getElementById(‘h-total’).value) || 0;
+const avgPctH = totalPelletsH > 0 && stats.avgHits > 0 ? Math.round((stats.avgHits / totalPelletsH) * 100) : stats.avgPct;
+
+HLS.unshift({
+id: Date.now(), type: ‘hl’, name,
+date: document.getElementById(‘h-date’).value,
+gun: document.getElementById(‘h-gun’).value,
+choke: document.getElementById(‘h-choke’).value,
+distance: document.getElementById(‘h-dist’).value,
+gauge: document.getElementById(‘h-gauge’).value,
+species,
+hull: document.getElementById(‘h-hull’).value,
+primer: document.getElementById(‘h-primer’).value,
+crimp: document.getElementById(‘h-crimp’).value,
+powder: document.getElementById(‘h-powder’).value,
+charge: document.getElementById(‘h-charge’).value,
+wad: document.getElementById(‘h-wad’).value,
+loadType: isDup ? ‘duplex’ : ‘single’,
+shot1: { material: document.getElementById(‘h-s1mat’).value, size: document.getElementById(‘h-s1sz’).value, weight: document.getElementById(‘h-s1wt’).value, position: document.getElementById(‘h-s1pos’).value },
+shot2: isDup ? { material: document.getElementById(‘h-s2mat’).value, size: document.getElementById(‘h-s2sz’).value, weight: document.getElementById(‘h-s2wt’).value, position: document.getElementById(‘h-s2pos’).value } : null,
+paperCount: papers.h.length,
+paperHits,
+paperImages: papers.h.map(p => p.dataUrl),
+avgHits: stats.avgHits, avgPct: avgPctH, spread: stats.spread, sd: stats.sd,
+patternPct: stats.avgHits, totalPellets: totalPelletsH,
+velocity: document.getElementById(‘h-vel’).value,
+pressure: document.getElementById(‘h-psi’).value,
+distribution: document.getElementById(‘h-distr’).value,
+symmetry: document.getElementById(‘h-sym’).value,
+fliers: document.getElementById(‘h-fliers’).value,
+notes: document.getElementById(‘h-notes’).value,
+verdict,
+aiAnalysis: document.getElementById(‘h-aip’).classList.contains(‘hidden’) ? null : document.getElementById(‘h-air’).innerHTML,
+});
+
+papers.h = [];
+window[‘pendingStats_h’] = null;
+resetForm(‘h’);
+persist();
+sideTab(‘hl’, ‘list’, document.getElementById(‘hls-list’));
+}
+
+// ─── SAVE FACTORY ─────────────────────────────────────────────────────────────
+function saveFAC() {
+const name = document.getElementById(‘f-name’).value.trim();
+if (!name) { alert(‘Enter a session name.’); return; }
+const species = document.getElementById(‘f-species’).value;
+const stats = computeSessionStats(‘f’);
+const pending = window[‘pendingStats_f’];
+const verdict = pending ? pending.verdict.replace(’_’,’ ’) : ‘pending’;
+const paperHits = stats.paperHits;
+const totalPelletsF = parseInt(document.getElementById(‘f-total’).value) || 0;
+const avgPctF = totalPelletsF > 0 && stats.avgHits > 0 ? Math.round((stats.avgHits / totalPelletsF) * 100) : stats.avgPct;
+
+FACS.unshift({
+id: Date.now(), type: ‘fac’, name,
+date: document.getElementById(‘f-date’).value,
+gun: document.getElementById(‘f-gun’).value,
+choke: document.getElementById(‘f-choke’).value,
+distance: document.getElementById(‘f-dist’).value,
+gauge: document.getElementById(‘f-gauge’).value,
+species,
+brand: document.getElementById(‘f-brand’).value,
+loadname: document.getElementById(‘f-loadname’).value,
+price: document.getElementById(‘f-price’).value,
+shotMaterial: document.getElementById(‘f-smat’).value,
+shotSize: document.getElementById(‘f-ssz’).value,
+shotWeight: document.getElementById(‘f-swt’).value,
+ratedVelocity: document.getElementById(‘f-rvel’).value,
+wad: document.getElementById(‘f-wad’).value,
+application: document.getElementById(‘f-app’).value,
+paperCount: papers.f.length,
+paperHits,
+paperImages: papers.f.map(p => p.dataUrl),
+avgHits: stats.avgHits, avgPct: avgPctF, spread: stats.spread, sd: stats.sd,
+patternPct: stats.avgHits, totalPellets: totalPelletsF,
+velocity: document.getElementById(‘f-vel’).value,
+distribution: document.getElementById(‘f-distr’).value,
+symmetry: document.getElementById(‘f-sym’).value,
+fliers: document.getElementById(‘f-fliers’).value,
+valueRating: document.getElementById(‘f-val’).value,
+notes: document.getElementById(‘f-notes’).value,
+verdict,
+aiAnalysis: document.getElementById(‘f-aip’).classList.contains(‘hidden’) ? null : document.getElementById(‘f-air’).innerHTML,
+});
+
+papers.f = [];
+window[‘pendingStats_f’] = null;
+resetForm(‘f’);
+persist();
+sideTab(‘fac’, ‘list’, document.getElementById(‘fs-list’));
+}
+
+function resetForm(p) {
+const hlIds = [‘h-name’,‘h-gun’,‘h-hull’,‘h-primer’,‘h-powder’,‘h-charge’,‘h-wad’,‘h-s1sz’,‘h-s1wt’,‘h-s2sz’,‘h-s2wt’,‘h-total’,‘h-vel’,‘h-psi’,‘h-notes’];
+const facIds = [‘f-name’,‘f-gun’,‘f-brand’,‘f-loadname’,‘f-price’,‘f-ssz’,‘f-swt’,‘f-rvel’,‘f-wad’,‘f-total’,‘f-vel’,‘f-notes’];
+(p === ‘h’ ? hlIds : facIds).forEach(id => { const el = document.getElementById(id); if(el) el.value=’’; });
+document.getElementById(p + ‘-paper-grid’).innerHTML = ‘’;
+document.getElementById(p + ‘-paper-count’).textContent = ‘’;
+document.getElementById(p + ‘-ai-section’).classList.add(‘hidden’);
+const aip = document.getElementById(p + ‘-aip’); if(aip) aip.classList.add(‘hidden’);
+if (p === ‘h’) {
+document.getElementById(‘h-distr’).value=5; document.getElementById(‘h-dv’).textContent=‘5’;
+document.getElementById(‘h-sym’).value=5; document.getElementById(‘h-sv’).textContent=‘5’;
+} else {
+document.getElementById(‘f-distr’).value=5; document.getElementById(‘f-dv’).textContent=‘5’;
+document.getElementById(‘f-sym’).value=5; document.getElementById(‘f-sv’).textContent=‘5’;
+}
+}
+
+// ─── DELETE ───────────────────────────────────────────────────────────────────
+function delHL(id) { if(!confirm(‘Delete?’)) return; HLS=HLS.filter(s=>s.id!==id); if(selHL?.id===id) selHL=null; persist(); }
+function delFAC(id) { if(!confirm(‘Delete?’)) return; FACS=FACS.filter(s=>s.id!==id); if(selFAC?.id===id) selFAC=null; persist(); }
+
+// ─── SELECT ───────────────────────────────────────────────────────────────────
+function selHLs(id) {
+selHL = HLS.find(s=>s.id===id);
+renderHLList();
+renderHLDetail();
+requestAnimationFrame(() => {
+const card = document.querySelector(’#hl-panel-list .sc.sel’);
+if (card) card.scrollIntoView({ behavior: ‘smooth’, block: ‘start’ });
+});
+}
+function selFACs(id) {
+selFAC = FACS.find(s=>s.id===id);
+renderFACList();
+renderFACDetail();
+requestAnimationFrame(() => {
+const card = document.querySelector(’#fac-panel-list .sc.sel-f’);
+if (card) card.scrollIntoView({ behavior: ‘smooth’, block: ‘start’ });
+});
+}
+
+// ─── RENDER ALL ───────────────────────────────────────────────────────────────
+function renderAll() {
+document.getElementById(‘shl’).textContent = HLS.length;
+document.getElementById(‘sfac’).textContent = FACS.length;
+renderHLList();
+renderFACList();
+}
+
+// ─── VERDICT HELPERS ──────────────────────────────────────────────────────────
+function verdictBadge(v) {
+if (!v || v===‘pending’) return `<span class="sc-verdict v-pending">PENDING</span>`;
+if (v===‘cull’) return `<span class="sc-verdict v-cull">CULL</span>`;
+if (v===‘pass’) return `<span class="sc-verdict v-pass">PASS</span>`;
+return `<span class="sc-verdict v-marginal">MARGINAL</span>`;
+}
+function verdictPill(v) {
+if (!v || v===‘pending’) return `<span class="rp" style="background:var(--faint);color:var(--muted);">PENDING</span>`;
+if (v===‘cull’) return `<span class="rp rp-p">CULL</span>`;
+if (v===‘pass’) return `<span class="rp rp-e">PASS</span>`;
+return `<span class="rp rp-g">MARGINAL</span>`;
+}
+
+// ─── HL RENDERS ───────────────────────────────────────────────────────────────
+function renderHLList() {
+const el = document.getElementById(‘hl-list’);
+if (!HLS.length) { el.innerHTML = es(‘🎯’,‘No Handload Sessions’,‘Log your first session using + New Load.’); return; }
+el.innerHTML = HLS.map(s => {
+const sl = s.loadType===‘duplex’
+? `${s.shot1?.material||''} ${s.shot1?.size||''} / ${s.shot2?.material||''} ${s.shot2?.size||''}`
+: `${s.shot1?.material||''} ${s.shot1?.size||''}`;
+const isOpen = selHL?.id === s.id;
+return `<div class="sc ${isOpen?'sel':''}" onclick="selHLs(${s.id})"> <div class="sc-row1"> <div class="sc-name">${s.name}</div> <div class="sc-hits">${s.avgHits>0?s.avgHits:''}</div> </div> <div class="sc-meta">${s.date||''} · ${s.choke||'—'} · ${s.distance?s.distance+' yd':'—'} · ${s.paperCount||0} rounds</div> <div class="sc-meta" style="margin-top:2px;">${sl}</div> <div class="sc-row2"> <div class="sc-badges">${verdictBadge(s.verdict)}${s.loadType==='duplex'?'<span class="tag tag-h">DUPLEX</span>':''}</div> <button class="del-btn" onclick="event.stopPropagation();delHL(${s.id})">Delete</button> </div> ${isOpen ? `<div style="margin-top:12px;border-top:1px solid var(--border);padding-top:12px;">${hlDetailHTML(s)}</div>` : ''} </div>`;
+}).join(’’);
+}
+
+function renderHLOverview() {
+const el = document.getElementById(‘hl-panel-overview’);
+if (!HLS.length) { el.innerHTML = es(‘🎯’,‘No Handload Sessions Yet’,‘Add your first session using + New Load.’); return; }
+const sorted = […HLS].filter(s=>s.avgPct>0).sort((a,b)=>b.avgPct-a.avgPct);
+const max = sorted.length ? Math.max(…sorted.map(s=>s.avgPct),1) : 1;
+el.innerHTML = ` <div class="scard" style="margin-bottom:10px;"><div class="scard-hd">Avg Pattern % — All Handloads</div> <div class="bc">${sorted.slice(0,10).map(s=>`
+<div class="br"><div class="bl">${s.name}</div>
+<div class="bt"><div class="bf" style="width:${(s.avgPct/max)*100}%">${s.avgPct>0?`<span class="bv">${s.avgPct}%</span>`:’’}</div></div>
+<div style="width:60px;text-align:right;">${verdictPill(s.verdict)}</div></div>`).join('')} </div> </div> <div class="scard" style="margin-bottom:10px;"><div class="scard-hd">All Handload Sessions</div> <div class="tbl-wrap"><table><thead><tr><th>Name</th><th>Shot</th><th>Rounds</th><th>Avg %</th><th>Avg Hits</th><th>Spread</th><th>SD</th><th>Verdict</th></tr></thead> <tbody>${HLS.map(s=>{ const sl = s.loadType==='duplex'?`<span class="tag tag-h">DUPLEX</span>${s.shot1?.material} ${s.shot1?.size}`:`${s.shot1?.material} ${s.shot1?.size}`; return `<tr onclick="selHLs(${s.id})" style="cursor:pointer;">
+<td>${s.name}</td><td>${sl}</td><td>${s.paperCount||0}</td>
+<td>${s.avgPct>0?s.avgPct+’%’:’—’}</td>
+<td>${s.avgHits>0?s.avgHits:’—’}</td>
+<td>${s.spread>0?‘±’+s.spread+’%’:’—’}</td>
+<td>${s.sd>0?s.sd+’%’:’—’}</td>
+<td>${verdictPill(s.verdict)}</td>
+</tr>`; }).join('')}</tbody></table></div> </div>`;
+}
+
+function renderHLByVar() {
+const el = document.getElementById(‘hl-panel-byvar’);
+if (HLS.length < 2) { el.innerHTML = es(‘📊’,‘Need More Data’,‘Log at least two sessions to compare variables.’); return; }
+const byChoke = gavg(HLS, s=>s.choke);
+const byPowder = gavg(HLS, s=>s.powder);
+const byShot = gavg(HLS, s=>s.shot1?`${s.shot1.material} ${s.shot1.size}`:’’);
+el.innerHTML = mbc(‘By Choke’,byChoke,false)+mbc(‘By Shot Type’,byShot,false)+mbc(‘By Powder’,byPowder,false);
+}
+
+function hlDetailHTML(s) {
+if (!s) return ‘’;
+const isDup = s.loadType===‘duplex’;
+const thr = THRESHOLDS[s.species] || THRESHOLDS.duck_large;
+return ` <div class="scard" style="margin-bottom:10px;"> <div class="scard-hd" style="justify-content:space-between;"><span>${s.name}</span>${verdictPill(s.verdict)}</div> <div class="stat-grid"> ${mc('Avg Pattern %',s.avgPct>0?s.avgPct+'%':'—')}${mc('Avg Hits/30"',s.avgHits>0?s.avgHits:'—')}${mc('Rounds Shot',s.paperCount||0)}${mc('Spread',s.spread>0?'±'+s.spread+'%':'—')} ${mc('SD',s.sd>0?s.sd+'%':'—')}${mc('Choke',s.choke||'—')}${mc('Distance',s.distance?s.distance+' yd':'—')}${mc('Species Target',thr.name)} </div> ${s.avgHits>0?`
+<div style="padding:12px 15px;border-top:1px solid var(--border);display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+<div class="ti ${s.avgHits>=thr.pass?'ti-pass':s.avgHits>=thr.marginal?'ti-marginal':'ti-cull'}" style="margin:0;flex:1;">
+<div class="ti-dot"></div>
+Pellet threshold (${thr.name}): Pass ≥${thr.pass} · Marginal ${thr.marginal}–${thr.pass-1} · Cull <${thr.marginal} — You averaged <strong>${s.avgHits}</strong> hits
+</div>
+</div>`:''} </div> ${s.paperImages?.length?`
+<div class="scard" style="margin-bottom:10px;"><div class="scard-hd">Pattern Boards (${s.paperImages.length} rounds)</div>
+<div style="padding:12px;"><div class="paper-grid">
+${s.paperImages.map((img,i)=>` <div class="paper-thumb" onclick="showImg('${img}')" style="cursor:pointer;"> <img src="${img}" alt="Round ${i+1}"> <div class="paper-thumb-label">Round ${i+1}${s.paperHits?.[i]?' · '+s.paperHits[i]+' hits':''}</div> </div>`).join(’’)}
+</div>
+${s.paperHits?.some(h=>h>0)?` <div style="margin-top:10px;"> <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;">Per-Round Results</div> ${s.paperHits.map((h,i)=>{ const pct = s.totalPellets>0?Math.round((h/s.totalPellets)*100):0; const col = h>=thr.pass?'var(--good)':h>=thr.marginal?'var(--warn)':'var(--danger)'; return h>0?`<div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--faint);font-family:'IBM Plex Mono',monospace;font-size:11px;">
+<span style="color:var(--muted)">Round ${i+1}</span>
+<span><span style="color:${col};font-family:'Bebas Neue',sans-serif;font-size:14px;">${h}</span><span style="color:var(--muted)"> hits ${pct>0?’(’+pct+’%)’:’’}</span></span>
+</div>`:''; }).join('')} </div>`:’’}
+</div></div>`:''} <div class="scard" style="margin-bottom:10px;"><div class="scard-hd">Components</div><div style="padding:13px;"> ${dr('Gauge',s.gauge)}${dr('Hull',s.hull)}${dr('Primer',s.primer)}${dr('Crimp',s.crimp)} ${dr('Powder',s.powder)}${dr('Charge',s.charge?s.charge+' gr':'')}${dr('Wad',s.wad)} <div style="border-top:1px dashed var(--border);margin:7px 0;"></div> ${dr('Load Type',isDup?'DUPLEX':'Single')} ${dr('Shot 1',s.shot1?`${s.shot1.material} ${s.shot1.size} — ${s.shot1.weight}oz`:'')} ${isDup&&s.shot2?dr('Shot 2',`${s.shot2.material} ${s.shot2.size} — ${s.shot2.weight}oz`):''} </div></div> ${s.aiAnalysis?`<div class="scard" style="margin-bottom:10px;"><div class="scard-hd">AI Multi-Round Analysis</div><div style="padding:13px;font-size:11px;line-height:1.8;">${s.aiAnalysis}</div></div>`:''} ${s.notes?`<div class="scard" style="margin-bottom:10px;"><div class="scard-hd">Notes</div><div style="padding:13px;font-size:12px;line-height:1.8;">${s.notes}</div></div>`:''} `;
+}
+
+// ─── FAC RENDERS ─────────────────────────────────────────────────────────────
+function renderFACList() {
+const el = document.getElementById(‘fac-list’);
+if (!FACS.length) { el.innerHTML = es(‘🏭’,‘No Factory Sessions’,‘Use + New Test to benchmark factory ammunition.’); return; }
+el.innerHTML = FACS.map(s => {
+const isOpen = selFAC?.id === s.id;
+return `<div class="sc ${isOpen?'sel-f':''}" onclick="selFACs(${s.id})"> <div class="sc-row1"> <div class="sc-name f">${s.brand||''} ${s.loadname||s.name}</div> <div class="sc-hits f">${s.avgHits>0?s.avgHits:''}</div> </div> <div class="sc-meta">${s.date||''} · ${s.choke||'—'} · ${s.paperCount||0} rounds</div> <div class="sc-meta" style="margin-top:2px;">${s.shotMaterial||''} ${s.shotSize||''}</div> <div class="sc-row2"> <div class="sc-badges">${verdictBadge(s.verdict)}</div> <button class="del-btn" onclick="event.stopPropagation();delFAC(${s.id})">Delete</button> </div> ${isOpen ? `<div style="margin-top:12px;border-top:1px solid var(--border);padding-top:12px;">${facDetailHTML(s)}</div>` : ''} </div>`;
+}).join(’’);
+}
+
+function renderFACOverview() {
+const el = document.getElementById(‘fac-panel-overview’);
+if (!FACS.length) { el.innerHTML = es(‘🏭’,‘No Factory Load Tests Yet’,‘Benchmark factory ammo through your gun and chokes here.’); return; }
+const sorted = […FACS].filter(s=>s.avgPct>0).sort((a,b)=>b.avgPct-a.avgPct);
+const max = sorted.length ? Math.max(…sorted.map(s=>s.avgPct),1) : 1;
+el.innerHTML = ` <div class="scard" style="margin-bottom:10px;"><div class="scard-hd f">Avg Pattern % — All Factory Loads</div> <div class="bc">${sorted.slice(0,10).map(s=>`
+<div class="br"><div class="bl">${s.brand||’’} ${s.loadname||s.name}</div>
+<div class="bt"><div class="bf fbf" style="width:${(s.avgPct/max)*100}%">${s.avgPct>0?`<span class="bv">${s.avgPct}%</span>`:’’}</div></div>
+<div style="width:60px;text-align:right;">${verdictPill(s.verdict)}</div></div>`).join('')} </div> </div> <div class="scard" style="margin-bottom:10px;"><div class="scard-hd f">All Factory Load Sessions</div> <div class="tbl-wrap"><table><thead><tr><th>Name</th><th>Brand</th><th>Shot</th><th>Rounds</th><th>Avg %</th><th>Avg Hits</th><th>Spread</th><th>Verdict</th></tr></thead> <tbody>${FACS.map(s=>{ const stars=['','★','★★','★★★','★★★★','★★★★★'][parseInt(s.valueRating)||0]; return `<tr onclick="selFACs(${s.id})" style="cursor:pointer;">
+<td>${s.name}</td><td>${s.brand||’—’}</td>
+<td><span class="tag tag-f">${s.shotMaterial||’’}</span>${s.shotSize||’’}</td>
+<td>${s.paperCount||0}</td><td>${s.avgPct>0?s.avgPct+’%’:’—’}</td>
+<td>${s.avgHits>0?s.avgHits:’—’}</td>
+<td>${s.spread>0?‘±’+s.spread+’%’:’—’}</td>
+<td>${verdictPill(s.verdict)}</td>
+</tr>`; }).join('')}</tbody></table></div> </div>`;
+}
+
+function renderFACByBrand() {
+const el = document.getElementById(‘fac-panel-bybrand’);
+if (FACS.length < 2) { el.innerHTML = es(‘📊’,‘Need More Data’,‘Log at least two factory sessions to compare brands.’); return; }
+const byBrand = gavg(FACS, s=>s.brand||‘Unknown’);
+const byShot = gavg(FACS, s=>s.shotMaterial||‘Unknown’);
+const byChoke = gavg(FACS, s=>s.choke||‘Unknown’);
+el.innerHTML = mbc(‘By Brand’,byBrand,true)+mbc(‘By Shot Material’,byShot,true)+mbc(‘By Choke’,byChoke,true);
+}
+
+function facDetailHTML(s) {
+if (!s) return ‘’;
+const thr = THRESHOLDS[s.species] || THRESHOLDS.duck_large;
+const stars=[’’,‘★’,‘★★’,‘★★★’,‘★★★★’,‘★★★★★’][parseInt(s.valueRating)||0];
+return ` <div class="scard" style="margin-bottom:10px;"> <div class="scard-hd f" style="justify-content:space-between;"><span>${s.brand||''} — ${s.loadname||s.name}</span>${verdictPill(s.verdict)}</div> <div class="stat-grid"> ${mc('Avg Pattern %',s.avgPct>0?s.avgPct+'%':'—',true)}${mc('Avg Hits/30"',s.avgHits>0?s.avgHits:'—',true)}${mc('Rounds Shot',s.paperCount||0,true)}${mc('Spread',s.spread>0?'±'+s.spread+'%':'—',true)} ${mc('SD',s.sd>0?s.sd+'%':'—',true)}${mc('Choke',s.choke||'—',true)}${mc('Distance',s.distance?s.distance+' yd':'—',true)}${mc('Value',stars||'—',true)} </div> ${s.avgHits>0?`
+<div style="padding:12px 15px;border-top:1px solid var(--border);">
+<div class="ti ${s.avgHits>=thr.pass?'ti-pass':s.avgHits>=thr.marginal?'ti-marginal':'ti-cull'}" style="margin:0;">
+<div class="ti-dot"></div>
+${thr.name} threshold: Pass ≥${thr.pass} · Marginal ${thr.marginal}–${thr.pass-1} · Cull <${thr.marginal} — Avg <strong>${s.avgHits}</strong> hits
+</div>
+</div>`:''} </div> ${s.paperImages?.length?`
+<div class="scard" style="margin-bottom:10px;"><div class="scard-hd f">Pattern Boards (${s.paperImages.length} rounds)</div>
+<div style="padding:12px;"><div class="paper-grid">
+${s.paperImages.map((img,i)=>` <div class="paper-thumb" onclick="showImg('${img}')" style="cursor:pointer;"> <img src="${img}" alt="Round ${i+1}"> <div class="paper-thumb-label">Round ${i+1}${s.paperHits?.[i]?' · '+s.paperHits[i]+' hits':''}</div> </div>`).join(’’)}
+</div></div>
+</div>`:''} <div class="scard" style="margin-bottom:10px;"><div class="scard-hd f">Ammunition Details</div><div style="padding:13px;"> ${dr('Brand',s.brand)}${dr('Load Name',s.loadname)}${dr('Price',s.price)}${dr('Gauge',s.gauge)} ${dr('Shot Material',s.shotMaterial)}${dr('Shot Size',s.shotSize)}${dr('Shot Weight',s.shotWeight?s.shotWeight+' oz':'')} ${dr('Rated Velocity',s.ratedVelocity?s.ratedVelocity+' fps':'')}${dr('Wad',s.wad)} </div></div> ${s.aiAnalysis?`<div class="scard" style="margin-bottom:10px;"><div class="scard-hd f">AI Multi-Round Analysis</div><div style="padding:13px;font-size:11px;line-height:1.8;">${s.aiAnalysis}</div></div>`:''} ${s.notes?`<div class="scard" style="margin-bottom:10px;"><div class="scard-hd f">Notes</div><div style="padding:13px;font-size:12px;line-height:1.8;">${s.notes}</div></div>`:''} `;
+}
+
+// ─── HEAD-TO-HEAD ─────────────────────────────────────────────────────────────
+function renderCompare() {
+const el = document.getElementById(‘cmp-area’);
+if (!HLS.length && !FACS.length) { el.innerHTML = es(‘⚖️’,‘Nothing to Compare Yet’,‘Log sessions in both Handloads and Factory pages.’); return; }
+const hlSorted = […HLS].sort((a,b)=>b.avgPct-a.avgPct);
+const facSorted = […FACS].sort((a,b)=>b.avgPct-a.avgPct);
+const hlBest=hlSorted[0], facBest=facSorted[0];
+const hlAvg = HLS.length?Math.round(HLS.reduce((s,x)=>s+(x.avgPct||0),0)/HLS.length):0;
+const facAvg = FACS.length?Math.round(FACS.reduce((s,x)=>s+(x.avgPct||0),0)/FACS.length):0;
+const combined = […hlSorted.slice(0,5).map(s=>({…s,isHL:true})),…facSorted.slice(0,5).map(s=>({…s,isHL:false}))].sort((a,b)=>b.avgPct-a.avgPct);
+const cmax = combined.length?Math.max(…combined.map(s=>s.avgPct),1):1;
+el.innerHTML = ` <div class="scard"> <div class="scard-hd" style="gap:10px;"><span style="color:var(--accent)">HANDLOADS</span><span style="color:var(--muted);font-size:9px;">VS</span><span style="color:var(--factory)">FACTORY</span></div> <div style="display:grid;grid-template-columns:1fr 1fr;"> <div style="padding:18px 20px;border-right:1px solid var(--border);"> <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--accent);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">Handloads — ${HLS.length} sessions</div> ${hlBest&&hlBest.avgPct>0?`<div style="font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--accent);">${hlBest.avgPct}%</div><div style="font-size:11px;color:var(--muted);font-family:monospace;">Best: ${hlBest.name}</div><div style="font-size:11px;color:var(--muted);font-family:monospace;margin-top:3px;">Avg: ${hlAvg}%</div>`:'<div style="color:var(--muted);font-family:monospace;font-size:11px;">No data yet</div>'} </div> <div style="padding:18px 20px;"> <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--factory);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">Factory — ${FACS.length} sessions</div> ${facBest&&facBest.avgPct>0?`<div style="font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--factory);">${facBest.avgPct}%</div><div style="font-size:11px;color:var(--muted);font-family:monospace;">Best: ${facBest.brand||’’} ${facBest.loadname||facBest.name}</div><div style="font-size:11px;color:var(--muted);font-family:monospace;margin-top:3px;">Avg: ${facAvg}%</div>`:'<div style="color:var(--muted);font-family:monospace;font-size:11px;">No data yet</div>'} </div> </div> </div> ${combined.length?`<div class="scard"><div class="scard-hd">Top Combined — Handloads vs Factory</div>
+<div class="bc">${combined.slice(0,10).map(s=>` <div class="br"> <div class="bl" style="color:${s.isHL?'var(--accent)':'var(--factory)'}">${s.isHL?'HL':'FAC'} · ${s.isHL?s.name:(s.brand||'')+' '+(s.loadname||s.name)}</div> <div class="bt"><div class="bf ${s.isHL?'':'fbf'}" style="width:${(s.avgPct/cmax)*100}%">${s.avgPct>0?`<span class="bv">${s.avgPct}%</span>`:''}</div></div> <div style="width:60px;text-align:right;">${verdictPill(s.verdict)}</div> </div>`).join(’’)}
+</div></div>`:''} `;
+}
+
+// ─── HELPERS ─────────────────────────────────────────────────────────────────
+function gavg(arr, kfn) {
+const g={};
+arr.forEach(s=>{const k=kfn(s);if(!k||(s.avgPct||0)===0)return;if(!g[k])g[k]=[];g[k].push(s.avgPct||0);});
+const r={};
+Object.entries(g).forEach(([k,v])=>{r[k]=Math.round(v.reduce((a,b)=>a+b,0)/v.length);});
+return r;
+}
+function mbc(title,data,isF) {
+const entries=Object.entries(data).sort((a,b)=>b[1]-a[1]);
+if(!entries.length) return `<div class="scard" style="margin-bottom:10px;"><div class="ch ${isF?'f':''}">${title}</div><div style="padding:20px;text-align:center;color:var(--muted);font-size:11px;font-family:monospace;">No data</div></div>`;
+const max=Math.max(…entries.map(e=>e[1]),1);
+return `<div class="scard" style="margin-bottom:10px;"><div class="ch ${isF?'f':''}">${title}</div><div class="bc"> ${entries.map(([k,v])=>`<div class="br"><div class="bl">${k}</div><div class="bt"><div class="bf ${isF?'fbf':''}" style="width:${(v/max)*100}%"><span class="bv">${v}%</span></div></div></div>`).join(’’)}
+
+  </div></div>`;
+}
+function mc(label,val,isF) { return `<div class="stat-cell"><div class="stat-label">${label}</div><div class="stat-val ${isF?'f':''}">${val||'—'}</div></div>`; }
+function dr(label,val) { if(!val)return''; return `<div class="dr"><span class="dl">${label}</span><span class="dv">${val}</span></div>`; }
+function es(icon,title,sub) { return `<div class="es"><div class="es-icon">${icon}</div><div class="es-title">${title}</div><div class="es-sub">${sub}</div></div>`; }
+
+// ─── DEV PANEL ────────────────────────────────────────────────────────────────
+function devLog(msg, cls) {
+const el = document.getElementById(‘dev-log’);
+if (!el) return;
+const colors = { ok: ‘#4bc87a’, warn: ‘#d4843a’, err: ‘#c84b4b’, ‘’ : ‘#7a7568’ };
+el.innerHTML += `<span style="color:${colors[cls||'']||colors['']}">${msg}</span>\n`;
+el.scrollTop = el.scrollHeight;
+}
+
+function clearAllData() {
+if (!confirm(‘Delete ALL Pattern Lab sessions? This cannot be undone.’)) return;
+localStorage.removeItem(‘pl-hl’);
+localStorage.removeItem(‘pl-fac’);
+HLS = []; FACS = []; selHL = null; selFAC = null;
+renderAll();
+document.getElementById(‘dev-log’).innerHTML = ‘’;
+devLog(‘Cleared all data.’, ‘warn’);
+}
+
+function stressInject() {
+const log = document.getElementById(‘dev-log’);
+log.innerHTML = ‘’;
+devLog(‘Starting injection…’, ‘ok’);
+
+const THRS = {
+duck_small:  { pass: 90,  marginal: 70 },
+duck_medium: { pass: 100, marginal: 80 },
+duck_large:  { pass: 115, marginal: 90 },
+goose:       { pass: 60,  marginal: 45 },
+};
+
+function iv(avgHits, avgPct, spread, species) {
+const t = THRS[species] || THRS.duck_large;
+if (avgHits === 0) return ‘pending’;
+if (avgPct < 50) return ‘cull’;
+if (spread > 25) return ‘cull’;
+if (avgHits < t.marginal) return ‘cull’;
+if (avgHits >= t.pass && avgPct >= 70 && spread <= 15) return ‘pass’;
+return ‘marginal’;
+}
+
+function calcStats(hits, total) {
+const avg = hits.reduce((a,b)=>a+b,0) / hits.length;
+const spread = Math.max(…hits) - Math.min(…hits);
+const sd = Math.sqrt(hits.map(h=>(h-avg)**2).reduce((a,b)=>a+b,0)/hits.length);
+const avgPct = total > 0 ? Math.round((avg/total)*100) : 0;
+const avgHits = Math.round(avg);
+return { avgHits, avgPct, spread: Math.round(spread), sd: Math.round(sd*10)/10, verdict: iv(avgHits, avgPct, Math.round(spread), ‘’) };
+}
+
+const now = Date.now();
+
+const hlRaw = [
+{ name:‘HL-1 Boss #4 Bismuth Buffered’, date:‘2025-09-15’, gun:‘Remington 870 28”’, choke:‘Modified’, distance:‘40’, gauge:‘12ga 3”’, species:‘duck_large’, hull:‘Cheddite’, primer:‘Cheddite 209’, crimp:‘Roll Crimp’, powder:‘Longshot’, charge:‘33.0’, wad:‘BPI BPGS’, loadType:‘single’, shot1:{material:‘Bismuth’,size:’#4’,weight:‘1.25’,position:‘Single’}, shot2:null, hits:[124,127,122,130,125], total:186, velocity:‘1300’, distribution:‘7’, symmetry:‘7’, fliers:‘none’, notes:‘Buffered load. Boss-style recipe. 66% avg pattern at modified choke. Source: UPH Boss vs Kent vs HEVI test Apr 2023.’ },
+{ name:‘HL-2 Boss #5 Bismuth 1.375oz’, date:‘2025-09-15’, gun:‘Remington 870 28”’, choke:‘Modified’, distance:‘40’, gauge:‘12ga 3”’, species:‘duck_large’, hull:‘Cheddite’, primer:‘Cheddite 209’, crimp:‘Roll Crimp’, powder:‘Longshot’, charge:‘34.5’, wad:‘BPI BPGS’, loadType:‘single’, shot1:{material:‘Bismuth’,size:’#5’,weight:‘1.375’,position:‘Single’}, shot2:null, hits:[141,145,138,148,143], total:267, velocity:‘1300’, distribution:‘6’, symmetry:‘7’, fliers:‘none’, notes:‘267 pellets in shell, 54% efficiency. Source: UPH Boss 3” 1-3/8oz #5 Bi test.’ },
+{ name:‘HL-3 Bismuth #3/#5 Duplex 1.5oz’, date:‘2025-09-22’, gun:‘Remington 870 28”’, choke:‘Modified’, distance:‘40’, gauge:‘12ga 3”’, species:‘duck_large’, hull:‘Cheddite’, primer:‘Cheddite 209’, crimp:‘Roll Crimp’, powder:‘Longshot’, charge:‘34.0’, wad:‘BPI BPGS’, loadType:‘duplex’, shot1:{material:‘Bismuth’,size:’#5’,weight:‘0.875’,position:‘Bottom (on wad)’}, shot2:{material:‘Bismuth’,size:’#3’,weight:‘0.625’,position:‘Top’}, hits:[119,122,121,118,125], total:226, velocity:‘1280’, distribution:‘6’, symmetry:‘6’, fliers:‘none’, notes:‘Boss #3/#5 bismuth duplex. 54% avg, tight spread=7. Source: UPH Boss duplex test.’ },
+{ name:‘HL-4 Steel #2 + TSS #9 Duplex’, date:‘2025-10-05’, gun:‘Beretta A400’, choke:‘Modified’, distance:‘40’, gauge:‘12ga 3”’, species:‘duck_large’, hull:‘Cheddite’, primer:‘CCI 209M’, crimp:‘Roll Crimp’, powder:‘Longshot’, charge:‘35.5’, wad:‘BPI TPS’, loadType:‘duplex’, shot1:{material:‘Steel’,size:’#2’,weight:‘1.0’,position:‘Bottom (on wad)’}, shot2:{material:‘TSS’,size:’#9’,weight:‘0.33’,position:‘Top’}, hits:[155,162,148,158,165], total:203, velocity:‘1400’, distribution:‘8’, symmetry:‘8’, fliers:‘none’, notes:‘Steel/TSS duplex: 25-40 more pellets vs straight steel. Source: MeatEater / OL duplex test.’ },
+{ name:‘HL-5 Bismuth #4 Unbuffered CULL’, date:‘2025-10-12’, gun:‘Remington 870 28”’, choke:‘Modified’, distance:‘40’, gauge:‘12ga 2.75”’, species:‘duck_large’, hull:‘Winchester AA’, primer:‘Winchester 209’, crimp:‘Fold - 8pt’, powder:‘Longshot’, charge:‘31.0’, wad:‘WAA12 (wrong for bismuth)’, loadType:‘single’, shot1:{material:‘Bismuth’,size:’#4’,weight:‘1.25’,position:‘Single’}, shot2:null, hits:[99,97,81,74,72], total:186, velocity:‘1300’, distribution:‘3’, symmetry:‘4’, fliers:‘many’, notes:‘REAL DATA: HEVI-Bismuth unbuffered. Per-round: 99,97,81,74,72 avg 84.6 (37%). Spread=27 triggers cull. Source: UPH actual data.’ },
+{ name:‘HL-6 Bismuth #3 / Steel #3 Duplex’, date:‘2025-10-19’, gun:‘Remington 870 28”’, choke:‘Modified’, distance:‘40’, gauge:‘12ga 3”’, species:‘duck_large’, hull:‘Cheddite’, primer:‘Cheddite 209’, crimp:‘Roll Crimp’, powder:‘Longshot’, charge:‘34.0’, wad:‘BPI BPGS’, loadType:‘duplex’, shot1:{material:‘Steel’,size:’#3’,weight:‘1.0’,position:‘Bottom (on wad)’}, shot2:{material:‘Bismuth’,size:’#3’,weight:‘0.375’,position:‘Top’}, hits:[107,102,102,100,94], total:181, velocity:‘1350’, distribution:‘5’, symmetry:‘6’, fliers:‘few’, notes:‘HEVI-Hammer style Bi/Steel duplex. Actual rounds: 107,102,102,100,94 avg 101 (55.86%). Below mallard 115 pass. Source: UPH actual data.’ },
+{ name:‘HL-7 Steel BB Goose Load 3.5”’, date:‘2025-11-01’, gun:‘Beretta A400 3.5”’, choke:‘Modified’, distance:‘40’, gauge:‘12ga 3.5”’, species:‘goose’, hull:‘Cheddite 3.5”’, primer:‘Cheddite 209’, crimp:‘Roll Crimp’, powder:‘Longshot’, charge:‘38.0’, wad:‘BPI BPGS 3.5”’, loadType:‘single’, shot1:{material:‘Steel’,size:‘BB’,weight:‘1.5’,position:‘Single’}, shot2:null, hits:[61,58,63,60,57], total:91, velocity:‘1450’, distribution:‘6’, symmetry:‘6’, fliers:‘few’, notes:‘Goose threshold: 60 pass. Avg 59.8 = MARGINAL. Tests species threshold switching.’ },
+{ name:‘HL-8 TSS #9 + Bismuth #3 Duplex’, date:‘2025-11-08’, gun:‘Beretta A400’, choke:‘Modified’, distance:‘40’, gauge:‘12ga 3”’, species:‘duck_large’, hull:‘Cheddite’, primer:‘Cheddite 209’, crimp:‘Roll Crimp’, powder:‘LilGun’, charge:‘29.5’, wad:‘BPI TPS’, loadType:‘duplex’, shot1:{material:‘TSS’,size:’#9’,weight:‘0.5’,position:‘Bottom (on wad)’}, shot2:{material:‘Bismuth’,size:’#3’,weight:‘0.875’,position:‘Top’}, hits:[142,138,147,141,145], total:171, velocity:‘1310’, distribution:‘8’, symmetry:‘9’, fliers:‘none’, notes:‘TSS/Bi duplex. Dense TSS core + bismuth coverage. Spread=9, outstanding consistency. Source: ShotgunWorld TSS/Bi duplex thread.’ },
+{ name:‘HL-9 Steel #2 Cylinder Bore’, date:‘2025-11-15’, gun:‘Remington 870 28”’, choke:‘Cylinder’, distance:‘40’, gauge:‘12ga 3”’, species:‘duck_large’, hull:‘Winchester AA’, primer:‘Winchester 209’, crimp:‘Fold - 8pt’, powder:‘Longshot’, charge:‘35.0’, wad:‘WAA12SL’, loadType:‘single’, shot1:{material:‘Steel’,size:’#2’,weight:‘1.25’,position:‘Single’}, shot2:null, hits:[35,42,38,44,29], total:151, velocity:‘1500’, distribution:‘2’, symmetry:‘3’, fliers:‘many’, notes:‘No choke = catastrophic pattern. Avg 37.6 hits (25%). Tests avgPct floor CULL trigger. Source: Rio steel cylinder bore result UPH forum.’ },
+];
+
+const facRaw = [
+{ name:‘Federal Speed-Shok 3” Steel #2’, date:‘2025-09-20’, gun:‘Beretta AX800 Suprema’, choke:‘Full’, distance:‘40’, gauge:‘12ga 3”’, species:‘duck_large’, brand:‘Federal’, loadname:‘Speed-Shok’, price:’$18.99/box’, shotMaterial:‘Steel’, shotSize:’#2’, shotWeight:‘1.25’, ratedVelocity:‘1550’, wad:‘Standard’, application:‘Waterfowl - Ducks’, hits:[128,123,131,119,125], total:151, velocity:’’, distribution:‘8’, symmetry:‘7’, fliers:‘none’, valueRating:‘5’, notes:‘REAL DATA — OL: 128 hits / 76% at full choke. Meets Tom Roster 90-pellet minimum. Best steel load tested. Source: Outdoor Life Best Duck Loads.’ },
+{ name:‘Winchester Bismuth 3” #4’, date:‘2025-10-03’, gun:‘Beretta Maxus’, choke:‘Full’, distance:‘40’, gauge:‘12ga 3”’, species:‘duck_large’, brand:‘Winchester’, loadname:‘Winchester Bismuth Waterfowl’, price:’$46.99/25’, shotMaterial:‘Bismuth’, shotSize:’#4’, shotWeight:‘1.375’, ratedVelocity:‘1400’, wad:‘Buffered’, application:‘Waterfowl - Ducks’, hits:[168,152,161,157,165], total:186, velocity:’’, distribution:‘9’, symmetry:‘9’, fliers:‘none’, valueRating:‘4’, notes:‘REAL DATA — OL: best pattern put 168 pellets in 30” circle. Buffered bismuth near lead performance. Source: OL Winchester Bismuth review.’ },
+{ name:‘Winchester Double Shot BB/#7 TSS’, date:‘2025-10-10’, gun:‘Beretta A400’, choke:‘Modified’, distance:‘40’, gauge:‘12ga 3”’, species:‘duck_large’, brand:‘Winchester’, loadname:‘Double Shot BB/#7 TSS’, price:’$54.99/25’, shotMaterial:‘Bismuth/Steel Duplex’, shotSize:‘BB / #7’, shotWeight:‘1.25’, ratedVelocity:‘1500’, wad:‘FliteControl’, application:‘Waterfowl - Ducks’, hits:[148,153,144,150,149], total:172, velocity:’’, distribution:‘8’, symmetry:‘8’, fliers:‘none’, valueRating:‘4’, notes:‘30% TSS / 70% steel by pellet count. Dense TSS core + steel coverage. Source: OL Winchester Double Shot test.’ },
+{ name:‘HEVI-Bismuth 2.75” #5 CULL’, date:‘2025-10-17’, gun:‘Remington 870 28”’, choke:‘Modified’, distance:‘40’, gauge:‘12ga 2.75”’, species:‘duck_large’, brand:‘HEVI-Shot’, loadname:‘HEVI-Bismuth Waterfowl #5’, price:’$44.99/25’, shotMaterial:‘Bismuth’, shotSize:’#5’, shotWeight:‘1.25’, ratedVelocity:‘1350’, wad:‘Standard’, application:‘Waterfowl - Ducks’, hits:[49,46,52,43,48], total:228, velocity:’’, distribution:‘3’, symmetry:‘3’, fliers:‘many’, valueRating:‘1’, notes:‘REAL DATA — Worst performer. 37% avg pattern. Payload measured 485gr vs expected 547gr. All 5 rounds fail. Source: UPH HEVI-Bismuth 37% test.’ },
+{ name:‘Kent Bismuth Waterfowl 2.75” #4’, date:‘2025-11-05’, gun:‘Remington 870 28”’, choke:‘Modified’, distance:‘40’, gauge:‘12ga 2.75”’, species:‘duck_large’, brand:‘Kent Cartridge’, loadname:‘Bismuth Waterfowl #4’, price:’$39.99/25’, shotMaterial:‘Bismuth’, shotSize:’#4’, shotWeight:‘1.25’, ratedVelocity:‘1350’, wad:‘Standard’, application:‘Waterfowl - Ducks’, hits:[128,122,127,131,122], total:212, velocity:’’, distribution:‘7’, symmetry:‘7’, fliers:‘none’, valueRating:‘3’, notes:‘59% avg pattern (126 hits). Typical modified choke bismuth. Source: UPH Kent Waterfowl #4 Bi 126 avg.’ },
+];
+
+const newHLS = [], newFACS = [];
+
+hlRaw.forEach((s, i) => {
+const st = calcStats(s.hits, s.total);
+const verdict = iv(st.avgHits, st.avgPct, st.spread, s.species);
+devLog(`HL-${i+1}: ${s.name}`, ‘’);
+devLog(`  hits:[${s.hits}] avg=${st.avgHits} pct=${st.avgPct}% spread=${st.spread} → ${verdict.toUpperCase()}`, verdict === ‘pass’ ? ‘ok’ : verdict === ‘cull’ ? ‘err’ : ‘warn’);
+newHLS.unshift({ id: now - i*1000, type:‘hl’, name:s.name, date:s.date, gun:s.gun, choke:s.choke, distance:s.distance, gauge:s.gauge, species:s.species, hull:s.hull, primer:s.primer, crimp:s.crimp, powder:s.powder, charge:s.charge, wad:s.wad, loadType:s.loadType, shot1:s.shot1, shot2:s.shot2, paperCount:s.hits.length, paperHits:s.hits, paperImages:[], avgHits:st.avgHits, avgPct:st.avgPct, spread:st.spread, sd:st.sd, patternPct:st.avgHits, totalPellets:s.total, velocity:s.velocity, pressure:’’, distribution:s.distribution, symmetry:s.symmetry, fliers:s.fliers, notes:s.notes, verdict, aiAnalysis:null });
+});
+
+facRaw.forEach((s, i) => {
+const st = calcStats(s.hits, s.total);
+const verdict = iv(st.avgHits, st.avgPct, st.spread, s.species);
+devLog(`FAC-${i+1}: ${s.name}`, ‘’);
+devLog(`  hits:[${s.hits}] avg=${st.avgHits} pct=${st.avgPct}% spread=${st.spread} → ${verdict.toUpperCase()}`, verdict === ‘pass’ ? ‘ok’ : verdict === ‘cull’ ? ‘err’ : ‘warn’);
+newFACS.unshift({ id: now - i*1000 - 50000, type:‘fac’, name:s.name, date:s.date, gun:s.gun, choke:s.choke, distance:s.distance, gauge:s.gauge, species:s.species, brand:s.brand, loadname:s.loadname, price:s.price, shotMaterial:s.shotMaterial, shotSize:s.shotSize, shotWeight:s.shotWeight, ratedVelocity:s.ratedVelocity, wad:s.wad, application:s.application, paperCount:s.hits.length, paperHits:s.hits, paperImages:[], avgHits:st.avgHits, avgPct:st.avgPct, spread:st.spread, sd:st.sd, patternPct:st.avgHits, totalPellets:s.total, velocity:s.velocity, distribution:s.distribution, symmetry:s.symmetry, fliers:s.fliers, valueRating:s.valueRating, notes:s.notes, verdict, aiAnalysis:null });
+});
+
+localStorage.setItem(‘pl-hl’, JSON.stringify(newHLS));
+localStorage.setItem(‘pl-fac’, JSON.stringify(newFACS));
+HLS = newHLS; FACS = newFACS; selHL = null; selFAC = null;
+renderAll();
+devLog(’’, ‘’);
+devLog(`Done. ${newHLS.length} handloads + ${newFACS.length} factory sessions loaded.`, ‘ok’);
+devLog(‘Tap Handloads or Factory tab to see sessions.’, ‘ok’);
+}
+
+function renderHLDetail() {
+// Detail is now inline in session card — renderHLList handles it
+renderHLList();
+}
+
+function renderFACDetail() {
+renderFACList();
+}
+
+// ─── AI CALIBRATION LOG ──────────────────────────────────────────────────────
+let CAL = JSON.parse(localStorage.getItem(‘pl-cal’) || ‘[]’);
+
+function calPersist() {
+localStorage.setItem(‘pl-cal’, JSON.stringify(CAL));
+}
+
+function calLog() {
+const session  = document.getElementById(‘cal-session’).value.trim() || ‘Unknown’;
+const shotsize = document.getElementById(‘cal-shotsize’).value.trim() || ‘—’;
+const hand     = parseInt(document.getElementById(‘cal-hand’).value);
+const ai       = parseInt(document.getElementById(‘cal-ai’).value);
+const paper    = document.getElementById(‘cal-paper’).value || ‘—’;
+const light    = document.getElementById(‘cal-light’).value || ‘—’;
+
+if (isNaN(hand) || isNaN(ai) || hand < 1 || ai < 1) {
+alert(‘Enter valid hand count and AI count (both > 0).’);
+return;
+}
+
+const err     = ai - hand;
+const errPct  = Math.round((Math.abs(err) / hand) * 100);
+const dir     = err > 0 ? ‘over’ : err < 0 ? ‘under’ : ‘exact’;
+
+CAL.unshift({
+id: Date.now(),
+date: new Date().toISOString().split(‘T’)[0],
+session, shotsize, hand, ai, err, errPct, dir, paper, light
+});
+
+calPersist();
+
+// Clear form
+document.getElementById(‘cal-hand’).value = ‘’;
+document.getElementById(‘cal-ai’).value = ‘’;
+document.getElementById(‘cal-session’).value = ‘’;
+
+calRender();
+}
+
+function calClear() {
+if (!confirm(‘Clear all calibration data?’)) return;
+CAL = [];
+calPersist();
+calRender();
+}
+
+function calRender() {
+const sum  = document.getElementById(‘cal-summary’);
+const tbl  = document.getElementById(‘cal-table’);
+if (!CAL.length) {
+sum.innerHTML = ‘’;
+tbl.innerHTML = ‘<div style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;color:var(--muted);padding:10px 0;">No entries yet. Log your first calibration after a session.</div>’;
+return;
+}
+
+// Running stats
+const n        = CAL.length;
+const avgErr   = Math.round(CAL.reduce((s,e)=>s+e.errPct,0) / n);
+const overCnt  = CAL.filter(e=>e.dir===‘over’).length;
+const underCnt = CAL.filter(e=>e.dir===‘under’).length;
+const exactCnt = CAL.filter(e=>e.dir===‘exact’).length;
+const best     = CAL.reduce((b,e)=>e.errPct<b.errPct?e:b, CAL[0]);
+const worst    = CAL.reduce((b,e)=>e.errPct>b.errPct?e:b, CAL[0]);
+
+// Accuracy badge
+const badge = avgErr <= 5  ? {label:‘EXCELLENT’, col:‘var(–good)’}
+: avgErr <= 10 ? {label:‘GOOD’,      col:‘var(–good)’}
+: avgErr <= 20 ? {label:‘FAIR’,       col:‘var(–warn)’}
+:                {label:‘NEEDS WORK’, col:‘var(–danger)’};
+
+// Paper/light breakdown
+const paperMap = {};
+CAL.forEach(e => {
+if (!e.paper || e.paper===’—’) return;
+if (!paperMap[e.paper]) paperMap[e.paper] = [];
+paperMap[e.paper].push(e.errPct);
+});
+const paperBreakdown = Object.entries(paperMap)
+.map(([p, errs]) => {
+const avg = Math.round(errs.reduce((s,x)=>s+x,0)/errs.length);
+return `<span style="color:var(--text);">${p}</span> avg ±${avg}% (${errs.length} shots)`;
+}).join(’  ·  ’);
+
+sum.innerHTML = `<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px;"> <div style="background:var(--input-bg);border-radius:6px;padding:10px;text-align:center;"> <div style="font-family:'Bebas Neue',sans-serif;font-size:28px;color:${badge.col};">${avgErr}%</div> <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Avg Error</div> </div> <div style="background:var(--input-bg);border-radius:6px;padding:10px;text-align:center;"> <div style="font-family:'Bebas Neue',sans-serif;font-size:28px;color:${badge.col};">${badge.label}</div> <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Rating (${n} shots)</div> </div> <div style="background:var(--input-bg);border-radius:6px;padding:10px;text-align:center;"> <div style="font-family:'Bebas Neue',sans-serif;font-size:16px;color:var(--text);line-height:1.3;"> <span style="color:var(--good);">↑${overCnt}</span> <span style="color:var(--danger);">↓${underCnt}</span> <span style="color:var(--muted);">=${exactCnt}</span> </div> <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Over / Under / Exact</div> </div> </div> ${paperBreakdown ?`<div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--muted);margin-bottom:10px;line-height:1.8;"><span style="color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-size:9px;">By Paper: </span>${paperBreakdown}</div>`: ''} <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--muted);margin-bottom:4px;"> Best: <span style="color:var(--good);">${best.session}</span> ±${best.errPct}% (${best.paper||'—'}, ${best.light||'—'}) &nbsp;·&nbsp; Worst: <span style="color:var(--danger);">${worst.session}</span> ±${worst.errPct}% </div>`;
+
+// Table of entries
+const rows = CAL.map(e => {
+const col = e.errPct <= 5 ? ‘var(–good)’ : e.errPct <= 15 ? ‘var(–warn)’ : ‘var(–danger)’;
+const sign = e.err > 0 ? ‘+’ : ‘’;
+return `<tr style="border-bottom:1px solid var(--faint);"> <td style="padding:6px 4px;font-size:10px;color:var(--muted);">${e.date}</td> <td style="padding:6px 4px;font-size:10px;color:var(--text);max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${e.session}</td> <td style="padding:6px 4px;font-size:10px;color:var(--muted);">${e.shotsize}</td> <td style="padding:6px 4px;font-size:12px;font-family:'Bebas Neue',sans-serif;color:var(--text);text-align:center;">${e.hand}</td> <td style="padding:6px 4px;font-size:12px;font-family:'Bebas Neue',sans-serif;color:var(--text);text-align:center;">${e.ai}</td> <td style="padding:6px 4px;font-size:12px;font-family:'Bebas Neue',sans-serif;color:${col};text-align:center;">${sign}${e.err}</td> <td style="padding:6px 4px;font-size:11px;font-family:'Bebas Neue',sans-serif;color:${col};text-align:center;">±${e.errPct}%</td> <td style="padding:6px 4px;font-size:9px;color:var(--muted);">${e.paper||'—'}</td> </tr>`;
+}).join(’’);
+
+tbl.innerHTML = `<div style="overflow-x:auto;"> <table style="width:100%;border-collapse:collapse;font-family:'IBM Plex Mono',monospace;"> <thead> <tr style="border-bottom:1px solid var(--border);"> <th style="padding:4px;font-size:9px;color:var(--muted);text-align:left;font-weight:normal;text-transform:uppercase;letter-spacing:1px;">Date</th> <th style="padding:4px;font-size:9px;color:var(--muted);text-align:left;font-weight:normal;text-transform:uppercase;letter-spacing:1px;">Session</th> <th style="padding:4px;font-size:9px;color:var(--muted);text-align:left;font-weight:normal;text-transform:uppercase;letter-spacing:1px;">Shot</th> <th style="padding:4px;font-size:9px;color:var(--muted);text-align:center;font-weight:normal;text-transform:uppercase;letter-spacing:1px;">Hand</th> <th style="padding:4px;font-size:9px;color:var(--muted);text-align:center;font-weight:normal;text-transform:uppercase;letter-spacing:1px;">AI</th> <th style="padding:4px;font-size:9px;color:var(--muted);text-align:center;font-weight:normal;text-transform:uppercase;letter-spacing:1px;">Δ</th> <th style="padding:4px;font-size:9px;color:var(--muted);text-align:center;font-weight:normal;text-transform:uppercase;letter-spacing:1px;">Err%</th> <th style="padding:4px;font-size:9px;color:var(--muted);text-align:left;font-weight:normal;text-transform:uppercase;letter-spacing:1px;">Paper</th> </tr> </thead> <tbody>${rows}</tbody> </table> </div>`;
+}
+
+// Render calibration on page load handled in main DOMContentLoaded above
+
+// ─── EXPORT / IMPORT ─────────────────────────────────────────────────────────
+function exportData() {
+const payload = {
+version: 1,
+exportedAt: new Date().toISOString(),
+handloads: HLS,
+factory: FACS,
+calibration: CAL
+};
+const json = JSON.stringify(payload, null, 2);
+const date = new Date().toISOString().split(‘T’)[0];
+const el   = document.getElementById(‘backup-status’);
+
+// data URI approach — works with local HTML files
+const dataUri = ‘data:application/json;charset=utf-8,’ + encodeURIComponent(json);
+const a       = document.createElement(‘a’);
+a.href        = dataUri;
+a.download    = ‘pattern-lab-backup-’ + date + ‘.json’;
+document.body.appendChild(a);
+a.click();
+document.body.removeChild(a);
+
+el.style.color = ‘var(–good)’;
+el.textContent = ‘✓ Exported ’ + HLS.length + ’ handloads, ’ + FACS.length + ’ factory sessions, ’ + CAL.length + ’ calibration entries — check your Downloads folder.’;
+}
+
+function importData(event) {
+const file = event.target.files[0];
+if (!file) return;
+const el = document.getElementById(‘backup-status’);
+
+const reader = new FileReader();
+reader.onload = function(e) {
+try {
+const data = JSON.parse(e.target.result);
+
+```
+  // Validate structure
+  if (!data.version || !Array.isArray(data.handloads) || !Array.isArray(data.factory)) {
+    throw new Error('Invalid backup file format.');
+  }
+
+  if (!confirm(`Import this backup?\n\n• ${data.handloads.length} handload sessions\n• ${data.factory.length} factory sessions\n• ${(data.calibration||[]).length} calibration entries\n• Exported: ${data.exportedAt?.split('T')[0] || 'unknown'}\n\nThis will REPLACE all current data.`)) {
+    event.target.value = '';
+    return;
+  }
+
+  HLS  = data.handloads;
+  FACS = data.factory;
+  CAL  = data.calibration || [];
+
+  localStorage.setItem('pl-hl',  JSON.stringify(HLS));
+  localStorage.setItem('pl-fac', JSON.stringify(FACS));
+  localStorage.setItem('pl-cal', JSON.stringify(CAL));
+
+  selHL = null; selFAC = null;
+  renderAll();
+  calRender();
+
+  el.style.color = 'var(--good)';
+  el.textContent = `✓ Imported ${HLS.length} handloads, ${FACS.length} factory sessions, ${CAL.length} calibration entries.`;
+} catch(err) {
+  el.style.color = 'var(--danger)';
+  el.textContent = `✗ Import failed: ${err.message}`;
+}
+event.target.value = '';
+```
+
+};
+reader.readAsText(file);
+}
+</script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  const swCode = `
+const CACHE = 'shot-caller-v1';
+self.addEventListener('install', e => {
+  self.skipWaiting();
+});
+self.addEventListener('activate', e => {
+  e.waitUntil(clients.claim());
+});
+self.addEventListener('fetch', e => {
+  e.respondWith(
+    caches.open(CACHE).then(cache =>
+      cache.match(e.request).then(cached => {
+        const fresh = fetch(e.request).then(resp => {
+          if (resp && resp.status === 200 && resp.type === 'basic') {
+            cache.put(e.request, resp.clone());
+          }
+          return resp;
+        }).catch(() => cached);
+        return cached || fresh;
+      })
+    )
+  );
+});
+`;
+  const blob = new Blob([swCode], {type: 'application/javascript'});
+  const swUrl = URL.createObjectURL(blob);
+  navigator.serviceWorker.register(swUrl).catch(() => {});
+}
+</script>
+
+</body>
+</html>
